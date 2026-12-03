@@ -44,7 +44,7 @@
         imageLink.className = 'item__img';
         imageLink.href = 'product/index.html?id=' + encodeURIComponent(item.id);
         var image = document.createElement('img');
-        image.src = '../assets/images/' + product.image;
+        image.src = product.imageData || ('../assets/images/' + product.image);
         image.alt = product.title;
         image.loading = 'lazy';
         imageLink.appendChild(image);

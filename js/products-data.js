@@ -2174,3 +2174,59 @@ window.AYNIM_PRODUCTS = {
     ]
   }
 };
+
+
+/* محصولات ایجادشده از پنل مدیریت را به کاتالوگ فروشگاه اضافه می‌کند. */
+(function () {
+  'use strict';
+
+  var STORAGE_KEY = 'aynim-admin-products-v1';
+  var categoryLinks = {
+    'پیراهن': '../shop-shirt.html',
+    'شلوار': '../shop-pants.html',
+    'هودی': '../shop-hoodie.html',
+    'کت': '../shop-coat.html'
+  };
+
+  function syncAdminProducts() {
+    Object.keys(window.AYNIM_PRODUCTS).forEach(function (id) {
+      if (window.AYNIM_PRODUCTS[id] && window.AYNIM_PRODUCTS[id].adminManaged) {
+        delete window.AYNIM_PRODUCTS[id];
+      }
+    });
+
+    try {
+      var saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      if (!Array.isArray(saved)) return;
+
+      saved.forEach(function (item) {
+        if (!item || !item.id || item.status !== 'فعال') return;
+
+        var id = String(item.id);
+        window.AYNIM_PRODUCTS[id] = {
+          id: id,
+          title: String(item.title || 'محصول جدید'),
+          code: String(item.code || id),
+          image: String(item.image || 'aynim-high-resolution-logo.png'),
+          imageData: String(item.imageData || ''),
+          price: Number(item.price) || 0,
+          oldPrice: Number(item.oldPrice) || null,
+          badge: 'جدید',
+          category: String(item.category || 'محصول'),
+          categoryHref: categoryLinks[item.category] || '../shop.html',
+          colors: [{ name: 'مشکی', hex: '#222222' }],
+          sizes: ['S', 'M', 'L', 'XL'],
+          specs: [],
+          description: String(item.description || 'محصول جدید فروشگاه آینیم.'),
+          related: [],
+          adminManaged: true
+        };
+      });
+    } catch (error) {
+      // در صورت نبود داده یا خراب بودن مقدار ذخیره‌شده، کاتالوگ اصلی باقی می‌ماند.
+    }
+  }
+
+  window.AynimProductStore = { sync: syncAdminProducts };
+  syncAdminProducts();
+})();

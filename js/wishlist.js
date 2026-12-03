@@ -106,7 +106,7 @@
 
       var image = document.createElement('img');
       image.className = 'card__img';
-      image.src = '../assets/images/' + product.image;
+      image.src = product.imageData || ('../assets/images/' + product.image);
       image.alt = product.title;
       image.loading = 'lazy';
 
@@ -156,6 +156,14 @@
       window.AynimUI.toast(added ? 'به علاقه‌مندی‌ها اضافه شد.' : 'از علاقه‌مندی‌ها حذف شد.');
     }
   }, true);
+
+  window.addEventListener('aynim:products-updated', function () {
+    products = window.AYNIM_PRODUCTS || {};
+    decorateCards();
+    decorateDetailButton();
+    refreshButtons();
+    renderWishlistPage();
+  });
 
   window.addEventListener('storage', function (event) {
     if (event.key === STORAGE_KEY) {

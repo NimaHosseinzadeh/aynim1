@@ -17,8 +17,8 @@
     <div class="user-sidebar__profile">
       <span class="user-sidebar__avatar">م</span>
       <div class="user-sidebar__info">
-        <div class="user-sidebar__name">مریم احمدی</div>
-        <div class="user-sidebar__email">maryam@example.com</div>
+        <div class="user-sidebar__name" data-user-name>مریم احمدی</div>
+        <div class="user-sidebar__email" data-user-email>maryam@example.com</div>
       </div>
     </div>
     <nav class="user-sidebar__nav">
@@ -32,7 +32,7 @@
       <a href="settings.html" class="user-sidebar__link user-sidebar__link--active"><i class="ri-settings-3-line"></i><span>تنظیمات</span></a>
     </nav>
     <div class="user-sidebar__footer">
-      <a href="../pages/login.html" class="user-sidebar__logout"><i class="ri-logout-box-r-line"></i><span>خروج از حساب</span></a>
+      <a href="../pages/login.html" class="user-sidebar__logout" data-auth-logout><i class="ri-logout-box-r-line"></i><span>خروج از حساب</span></a>
     </div>
   </aside>
 
@@ -123,5 +123,7 @@
   <label for="user-menu-toggle" class="user-overlay"></label>
 </div>
 
+  <script src="../js/auth.js"></script>
+  <script src="../js/user-guard.js"></script>
 </body>
 </html>

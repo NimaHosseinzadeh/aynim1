@@ -479,3 +479,9 @@
     align-items: stretch;
   }
 }
+
+/* Stage 2 - interactive panel feedback */
+.admin-feedback { display:none; margin:0 0 1rem; padding:.7rem 1rem; border-radius:.55rem; background:#edf8f2; color:#23734b; font-size:.82rem; }
+.admin-feedback--show { display:block; }
+.admin-empty { padding:2rem !important; color:var(--muted); text-align:center; }
+.admin-select--small { min-width:8.5rem; padding:.4rem .55rem; font-size:.75rem; border:1px solid var(--border); border-radius:.4rem; background:#fff; }

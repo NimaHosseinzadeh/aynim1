@@ -60,41 +60,44 @@
         <label class="auth__tab auth__tab--register" for="tab-register">ثبت نام</label>
       </div>
 
-      <form class="auth__form auth__form--login" action="../user/index.html">
+      <div class="auth__message" data-auth-message role="status" aria-live="polite"></div>
+
+      <form class="auth__form auth__form--login" id="customer-login-form">
         <label class="field">
           <span class="field__label">شماره موبایل</span>
-          <input class="field__input" type="tel" placeholder="۰۹۱۲۳۴۵۶۷۸۹" required>
+          <input class="field__input" type="tel" name="phone" placeholder="۰۹۱۲۳۴۵۶۷۸۹" autocomplete="username" required>
         </label>
         <label class="field">
           <span class="field__label">رمز عبور</span>
-          <input class="field__input" type="password" placeholder="رمز عبور" required>
+          <input class="field__input" type="password" name="password" placeholder="رمز عبور" autocomplete="current-password" required>
         </label>
         <div class="auth__row">
-          <label class="check"><input type="checkbox"> مرا به خاطر بسپار</label>
+          <label class="check"><input type="checkbox" name="remember"> مرا به خاطر بسپار</label>
         </div>
-        <button class="btn btn--primary auth__submit">ورود به حساب</button>
+        <button type="submit" class="btn btn--primary auth__submit">ورود به حساب</button>
       </form>
 
-      <form class="auth__form auth__form--register" action="../user/index.html">
+      <form class="auth__form auth__form--register" id="customer-register-form">
         <label class="field">
           <span class="field__label">نام و نام خانوادگی</span>
-          <input class="field__input" type="text" placeholder="نام کامل" required>
+          <input class="field__input" type="text" name="fullName" placeholder="نام کامل" autocomplete="name" required>
         </label>
         <label class="field">
           <span class="field__label">شماره موبایل</span>
-          <input class="field__input" type="tel" placeholder="۰۹۱۲۳۴۵۶۷۸۹" required>
+          <input class="field__input" type="tel" name="phone" placeholder="۰۹۱۲۳۴۵۶۷۸۹" autocomplete="username" required>
         </label>
         <label class="field">
           <span class="field__label">ایمیل</span>
-          <input class="field__input" type="email" placeholder="example@gmail.com">
+          <input class="field__input" type="email" name="email" placeholder="example@gmail.com" autocomplete="email">
         </label>
         <label class="field">
           <span class="field__label">رمز عبور</span>
-          <input class="field__input" type="password" placeholder="حداقل ۸ کاراکتر" minlength="8" required>
+          <input class="field__input" type="password" name="password" placeholder="حداقل ۸ کاراکتر" minlength="8" autocomplete="new-password" required>
         </label>
         <label class="check"><input type="checkbox" required> قوانین و مقررات آینیم را می‌پذیرم</label>
-        <button class="btn btn--primary auth__submit">ساخت حساب کاربری</button>
+        <button type="submit" class="btn btn--primary auth__submit">ساخت حساب کاربری</button>
       </form>
+      <p class="auth__admin-link">مدیر فروشگاه هستید؟ <a href="../admin/login.html">ورود به پنل مدیریت</a></p>
     </section>
   </main>
 
@@ -166,5 +169,6 @@
 
   <script src="../js/ui.js"></script>
   <script src="../js/cart.js"></script>
+  <script src="../js/auth.js"></script>
 </body>
 </html>

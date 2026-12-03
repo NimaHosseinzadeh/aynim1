@@ -30,7 +30,7 @@
     $('[data-product-price]').textContent = numberFormat.format(product.price) + ' تومان';
 
     var image = $('[data-product-image]');
-    image.src = '../../assets/images/' + product.image;
+    image.src = product.imageData || ('../../assets/images/' + product.image);
     image.alt = product.title;
 
     var badge = $('[data-product-badge]');

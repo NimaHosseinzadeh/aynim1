@@ -10,6 +10,8 @@
   <link rel="stylesheet" href="css/admin-pages.css">
 </head>
 <body>
+  <script src="../js/auth.js"></script>
+  <script src="../js/admin-panel.js"></script>
 
 <div class="admin">
   <input type="checkbox" id="admin-menu-toggle" class="admin__toggle" hidden>
@@ -101,13 +103,13 @@
 
         <div class="admin-toolbar">
           <form class="admin-search" role="search">
-            <input type="search" placeholder="جستجو با نام، ایمیل یا شماره تماس…">
+            <input type="search" data-customers-search placeholder="جستجو با نام، ایمیل یا شماره تماس…">
             <button type="button" aria-label="جستجو"><i class="ri-search-line"></i></button>
           </form>
-          <select class="admin-select">
-            <option>همه مشتریان</option>
-            <option>خریداران فعال</option>
-            <option>بدون خرید</option>
+          <select class="admin-select" data-customers-status>
+            <option value="">همه مشتریان</option>
+            <option value="فعال">مشتریان فعال</option>
+            <option value="غیرفعال">مشتریان غیرفعال</option>
           </select>
         </div>
 
@@ -119,85 +121,12 @@
                   <th>مشتری</th>
                   <th>ایمیل</th>
                   <th>تلفن</th>
-                  <th>تعداد سفارش</th>
+                  <th>وضعیت حساب</th>
                   <th>تاریخ عضویت</th>
                   <th>عملیات</th>
                 </tr>
               </thead>
-              <tbody>
-                <tr>
-                  <td>
-                    <div class="table__user">
-                      <span class="table__avatar">م</span>
-                      <span class="table__cell--bold">مریم احمدی</span>
-                    </div>
-                  </td>
-                  <td class="table__cell--muted">maryam@example.com</td>
-                  <td>۰۹۱۲۳۴۵۶۷۸۹</td>
-                  <td>۸</td>
-                  <td class="table__cell--muted">۱۴۰۴/۰۹/۱۲</td>
-                  <td>
-                    <div class="table__actions">
-                      <a href="customer-detail.html" class="btn btn--icon" title="مشاهده"><i class="ri-eye-line"></i></a>
-                      <button class="btn btn--icon" title="حذف"><i class="ri-delete-bin-line"></i></button>
-                    </div>
-                  </td>
-                </tr>
-                <tr>
-                  <td>
-                    <div class="table__user">
-                      <span class="table__avatar">ر</span>
-                      <span class="table__cell--bold">رضا کریمی</span>
-                    </div>
-                  </td>
-                  <td class="table__cell--muted">reza@example.com</td>
-                  <td>۰۹۳۵۱۲۳۴۵۶۷</td>
-                  <td>۳</td>
-                  <td class="table__cell--muted">۱۴۰۵/۰۱/۰۸</td>
-                  <td>
-                    <div class="table__actions">
-                      <a href="customer-detail.html" class="btn btn--icon" title="مشاهده"><i class="ri-eye-line"></i></a>
-                      <button class="btn btn--icon" title="حذف"><i class="ri-delete-bin-line"></i></button>
-                    </div>
-                  </td>
-                </tr>
-                <tr>
-                  <td>
-                    <div class="table__user">
-                      <span class="table__avatar">س</span>
-                      <span class="table__cell--bold">سارا رضایی</span>
-                    </div>
-                  </td>
-                  <td class="table__cell--muted">sara@example.com</td>
-                  <td>۰۹۱۹۸۷۶۵۴۳۲</td>
-                  <td>۱۲</td>
-                  <td class="table__cell--muted">۱۴۰۴/۰۵/۲۰</td>
-                  <td>
-                    <div class="table__actions">
-                      <a href="customer-detail.html" class="btn btn--icon" title="مشاهده"><i class="ri-eye-line"></i></a>
-                      <button class="btn btn--icon" title="حذف"><i class="ri-delete-bin-line"></i></button>
-                    </div>
-                  </td>
-                </tr>
-                <tr>
-                  <td>
-                    <div class="table__user">
-                      <span class="table__avatar">ع</span>
-                      <span class="table__cell--bold">علی موسوی</span>
-                    </div>
-                  </td>
-                  <td class="table__cell--muted">ali@example.com</td>
-                  <td>۰۹۱۲۷۶۵۴۳۲۱</td>
-                  <td>۰</td>
-                  <td class="table__cell--muted">۱۴۰۵/۰۴/۰۱</td>
-                  <td>
-                    <div class="table__actions">
-                      <a href="customer-detail.html" class="btn btn--icon" title="مشاهده"><i class="ri-eye-line"></i></a>
-                      <button class="btn btn--icon" title="حذف"><i class="ri-delete-bin-line"></i></button>
-                    </div>
-                  </td>
-                </tr>
-              </tbody>
+              <tbody data-admin-customers></tbody>
             </table>
           </div>
         </section>

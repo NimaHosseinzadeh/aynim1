@@ -9,6 +9,8 @@
   <link rel="stylesheet" href="css/admin.css">
 </head>
 <body>
+  <script src="../js/auth.js"></script>
+  <script src="../js/admin-panel.js"></script>
 
 <div class="admin">
   <input type="checkbox" id="admin-menu-toggle" class="admin__toggle" hidden>
@@ -101,7 +103,6 @@
         <div class="admin-head">
           <div>
             <h1 class="admin-head__title">سفارش‌ها</h1>
-            <p class="admin-head__desc">مدیریت و پیگیری تمام سفارش‌های فروشگاه</p>
           </div>
           <div class="admin-head__actions">
             <button class="btn btn--outline btn--sm"><i class="ri-download-2-line"></i> خروجی اکسل</button>
@@ -111,15 +112,17 @@
         <!-- Toolbar -->
         <div class="admin-toolbar">
           <form class="admin-search" role="search">
-            <input type="search" placeholder="جستجو با شماره سفارش یا نام مشتری…">
+            <input type="search" data-orders-search placeholder="جستجو با شماره سفارش یا نام مشتری…">
             <button type="button" aria-label="جستجو"><i class="ri-search-line"></i></button>
           </form>
-          <select class="admin-select">
-            <option>همه وضعیت‌ها</option>
-            <option>در انتظار پرداخت</option>
-            <option>پرداخت شده</option>
-            <option>ارسال شده</option>
-            <option>لغو شده</option>
+          <select class="admin-select" data-orders-status>
+            <option value="">همه وضعیت‌ها</option>
+            <option value="در انتظار">در انتظار</option>
+            <option value="پرداخت شده">پرداخت شده</option>
+            <option value="در حال پردازش">در حال پردازش</option>
+            <option value="ارسال شده">ارسال شده</option>
+            <option value="تکمیل شده">تکمیل شده</option>
+            <option value="لغو شده">لغو شده</option>
           </select>
           <select class="admin-select">
             <option>جدیدترین</option>
@@ -139,83 +142,10 @@
                   <th>تاریخ</th>
                   <th>مبلغ</th>
                   <th>وضعیت</th>
-                  <th>عملیات</th>
+                  <th>تغییر وضعیت</th>
                 </tr>
               </thead>
-              <tbody>
-                <tr>
-                  <td class="table__cell--bold">#A-۱۰۲۴</td>
-                  <td>
-                    <div class="table__user">
-                      <span class="table__avatar">م</span>
-                      <span>مریم احمدی</span>
-                    </div>
-                  </td>
-                  <td class="table__cell--muted">۱۴۰۵/۰۴/۱۲</td>
-                  <td class="table__cell--bold">۲,۸۵۰,۰۰۰</td>
-                  <td><span class="badge badge--paid">پرداخت شده</span></td>
-                  <td>
-                    <div class="table__actions">
-                      <a href="order-detail.html" class="btn btn--icon" title="جزئیات"><i class="ri-eye-line"></i></a>
-                      <button class="btn btn--icon" title="حذف"><i class="ri-delete-bin-line"></i></button>
-                    </div>
-                  </td>
-                </tr>
-                <tr>
-                  <td class="table__cell--bold">#A-۱۰۲۳</td>
-                  <td>
-                    <div class="table__user">
-                      <span class="table__avatar">ر</span>
-                      <span>رضا کریمی</span>
-                    </div>
-                  </td>
-                  <td class="table__cell--muted">۱۴۰۵/۰۴/۱۲</td>
-                  <td class="table__cell--bold">۱,۴۵۰,۰۰۰</td>
-                  <td><span class="badge badge--pending">در انتظار</span></td>
-                  <td>
-                    <div class="table__actions">
-                      <a href="order-detail.html" class="btn btn--icon" title="جزئیات"><i class="ri-eye-line"></i></a>
-                      <button class="btn btn--icon" title="حذف"><i class="ri-delete-bin-line"></i></button>
-                    </div>
-                  </td>
-                </tr>
-                <tr>
-                  <td class="table__cell--bold">#A-۱۰۲۲</td>
-                  <td>
-                    <div class="table__user">
-                      <span class="table__avatar">س</span>
-                      <span>سارا رضایی</span>
-                    </div>
-                  </td>
-                  <td class="table__cell--muted">۱۴۰۵/۰۴/۱۱</td>
-                  <td class="table__cell--bold">۴,۲۰۰,۰۰۰</td>
-                  <td><span class="badge badge--shipped">ارسال شده</span></td>
-                  <td>
-                    <div class="table__actions">
-                      <a href="order-detail.html" class="btn btn--icon" title="جزئیات"><i class="ri-eye-line"></i></a>
-                      <button class="btn btn--icon" title="حذف"><i class="ri-delete-bin-line"></i></button>
-                    </div>
-                  </td>
-                </tr>
-                <tr>
-                  <td class="table__cell--bold">#A-۱۰۲۱</td>
-                  <td>
-                    <div class="table__user">
-                      <span class="table__avatar">ع</span>
-                      <span>علی موسوی</span>
-                    </div>
-                  </td>
-                  <td class="table__cell--muted">۱۴۰۵/۰۴/۱۱</td>
-                  <td class="table__cell--bold">۹۸۰,۰۰۰</td>
-                  <td><span class="badge badge--canceled">لغو شده</span></td>
-                  <td>
-                    <div class="table__actions">
-                      <a href="order-detail.html" class="btn btn--icon" title="جزئیات"><i class="ri-eye-line"></i></a>
-                      <button class="btn btn--icon" title="حذف"><i class="ri-delete-bin-line"></i></button>
-                    </div>
-                  </td>
-                </tr>
-              </tbody>
+              <tbody data-admin-orders></tbody>
             </table>
           </div>
         </section>

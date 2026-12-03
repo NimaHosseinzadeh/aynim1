@@ -9,6 +9,8 @@
   <link rel="stylesheet" href="css/admin.css">
 </head>
 <body>
+  <script src="../js/auth.js"></script>
+  <script src="../js/admin-panel.js"></script>
 
 <div class="admin">
   <input type="checkbox" id="admin-menu-toggle" class="admin__toggle" hidden>
@@ -104,7 +106,7 @@
           </div>
         </div>
 
-        <form>
+        <form id="admin-product-form">
           <!-- Basic info -->
           <section class="admin-card" style="margin-bottom: 1rem;">
             <div class="admin-card__head">
@@ -114,12 +116,12 @@
               <div class="form-grid">
                 <div class="field field--wide">
                   <label class="field__label field__label--required" for="title">نام محصول</label>
-                  <input class="field__input" type="text" id="title" placeholder="مثلاً تی شرت آستین کوتاه مردانه">
+                  <input class="field__input" type="text" id="title" placeholder="مثلاً تی شرت آستین کوتاه مردانه" required>
                 </div>
                 <div class="field">
                   <label class="field__label field__label--required" for="category">دسته‌بندی</label>
-                  <select class="field__select" id="category">
-                    <option>انتخاب کنید…</option>
+                  <select class="field__select" id="category" required>
+                    <option value="">انتخاب کنید…</option>
                     <option>پیراهن</option>
                     <option>شلوار</option>
                     <option>هودی</option>
@@ -132,7 +134,7 @@
                 </div>
                 <div class="field">
                   <label class="field__label field__label--required" for="price">قیمت (تومان)</label>
-                  <input class="field__input" type="number" id="price" placeholder="868000">
+                  <input class="field__input" type="number" id="price" placeholder="868000" min="1" required>
                 </div>
                 <div class="field">
                   <label class="field__label" for="price-old">قیمت قبل از تخفیف</label>
@@ -155,7 +157,7 @@
               <div class="form-grid">
                 <div class="field">
                   <label class="field__label" for="stock">موجودی</label>
-                  <input class="field__input" type="number" id="stock" placeholder="0">
+                  <input class="field__input" type="number" id="stock" placeholder="0" min="0">
                 </div>
                 <div class="field">
                   <label class="field__label" for="status">وضعیت نمایش</label>
@@ -179,7 +181,7 @@
                 <span style="font-size:0.85rem; color: var(--muted); margin-top:0.5rem;">
                   تصاویر را اینجا رها کنید یا کلیک کنید
                 </span>
-                <input type="file" hidden multiple accept="image/*">
+                <input type="file" hidden accept="image/*">
               </label>
             </div>
           </section>

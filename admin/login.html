@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ورود مدیر | پنل Aynim</title>
+  <link rel="icon" href="../assets/images/aynim-high-resolution-logo.png">
+  <link rel="stylesheet" href="../assets/icons/remixicon/remixicon.css">
+  <link rel="stylesheet" href="css/admin-auth.css">
+  <style>
+    ::placeholder{
+        text-align: right;
+    }
+  </style>
+</head>
+<body class="admin-auth-page">
+  <main class="admin-auth">
+    <a href="../index.html" class="admin-auth__back"><i class="ri-arrow-right-line"></i> بازگشت به فروشگاه</a>
+    <section class="admin-auth__card">
+      <img src="../assets/images/aynim-high-resolution-logo.png" alt="Aynim" class="admin-auth__logo">
+      <span class="admin-auth__icon"><i class="ri-shield-user-line"></i></span>
+      <h1>ورود به پنل مدیریت</h1>
+      <p class="admin-auth__description">برای ادامه، اطلاعات حساب مدیر را وارد کنید.</p>
+
+      <div class="admin-auth__message" data-admin-login-message role="status" aria-live="polite"></div>
+      <form id="admin-login-form" class="admin-auth__form">
+        <label class="admin-auth__field">
+          <span>ایمیل مدیر</span>
+          <input type="email" name="email" placeholder="ایمیل مدیر را وارد کنید" autocomplete="username" required>
+        </label>
+        <label class="admin-auth__field">
+          <span>رمز عبور</span>
+          <input type="password" name="password" placeholder="رمز عبور مدیر" autocomplete="current-password" required>
+        </label>
+        <label class="admin-auth__remember"><input type="checkbox" name="remember" checked> مرا به خاطر بسپار</label>
+        <button type="submit" class="admin-auth__submit">ورود به مدیریت <i class="ri-arrow-left-line"></i></button>
+      </form>
+    </section>
+  </main>
+  <script src="../js/auth.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const form = document.getElementById('admin-login-form');
+      const message = document.querySelector('[data-admin-login-message]');
+      form.addEventListener('submit', async function (event) {
+        event.preventDefault();
+        const button = form.querySelector('button[type="submit"]');
+        button.disabled = true;
+        message.textContent = '';
+        message.classList.remove('is-visible', 'is-error');
+        try {
+          await window.AynimAuth.ensureAdmin();
+          const data = new FormData(form);
+          await window.AynimAuth.login(data.get('email'), data.get('password'), 'admin', data.get('remember') === 'on');
+          window.location.href = 'index.html';
+        } catch (error) {
+          message.textContent = error.message || 'ورود انجام نشد.';
+          message.classList.add('is-visible', 'is-error');
+          button.disabled = false;
+        }
+      });
+    });
+  </script>
+</body>
+</html>
