@@ -30,7 +30,7 @@
         <a href="wishlist.html" class="icon-btn" aria-label="علاقه‌مندی‌ها">
           <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.800-8 11-8 11z"/></svg>
         </a>
-        <a href="login.html" class="btn btn--primary btn--sm"><img src="../assets/icons/account.svg" alt="">ورود / ثبت نام</a>
+        <a data-auth-action data-auth-guest="login.html" data-auth-customer="../user/index.html" data-auth-admin="../admin/index.html" href="login.html" class="btn btn--primary btn--sm"><img src="../assets/icons/account.svg" alt="">ورود / ثبت نام</a>
         <a href="cart.html" class="cart" aria-label="سبد خرید"><img src="../assets/icons/shopping-bag.svg" alt=""><span class="cart__count">۰</span></a>
       </div>
     </div>
@@ -62,6 +62,7 @@
     </div>
 
     <div class="cart-page" data-cart-page>
+      <p class="cart__warning" data-cart-warning hidden role="status"></p>
       <ul class="items" data-cart-items aria-live="polite"></ul>
 
       <div class="cart-empty" data-cart-empty hidden>
@@ -73,17 +74,13 @@
 
       <aside class="summary" aria-label="خلاصه سفارش">
         <h2 class="summary__title">خلاصه سفارش</h2>
-        <form class="coupon" data-coupon-form>
-          <input class="coupon__input" type="text" placeholder="" aria-label="کد تخفیف" disabled>
-          <button class="btn btn--dark btn--sm" type="button" disabled>ثبت</button>
-        </form>
         <dl class="summary__list">
           <div><dt>مبلغ محصولات</dt><dd data-cart-subtotal>۰ تومان</dd></div>
           <div class="summary__discount" data-cart-discount-row hidden><dt>تخفیف محصولات</dt><dd data-cart-discount>۰ تومان</dd></div>
-          <div><dt>هزینه ارسال</dt><dd>رایگان</dd></div>
+          <div><dt>هزینه ارسال</dt><dd data-cart-shipping>رایگان</dd></div>
           <div class="summary__total"><dt>مبلغ قابل پرداخت</dt><dd data-cart-total>۰ تومان</dd></div>
         </dl>
-        <a href="login.html" class="btn btn--primary summary__pay" data-cart-checkout aria-disabled="true">ادامه فرایند خرید</a>
+        <a href="checkout.html" class="btn btn--primary summary__pay" data-cart-checkout aria-disabled="true">ادامه فرایند خرید</a>
         <a href="shop.html" class="summary__back">بازگشت به فروشگاه</a>
       </aside>
     </div>
@@ -156,8 +153,13 @@
   </footer>
 
   <script src="../js/products-data.js"></script>
+<script src="../js/storefront-sync.js"></script>
   <script src="../js/ui.js"></script>
   <script src="../js/cart.js"></script>
+  <script src="../js/auth.js"></script>
   <script src="../js/cart-page.js"></script>
+<script src="../js/storefront-banner.js"></script>
+<script src="../js/storefront-settings.js"></script>
+<script src="../js/auth-ui.js"></script>
 </body>
 </html>

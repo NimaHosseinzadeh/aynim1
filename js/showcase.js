@@ -1,45 +1,68 @@
-/* ==========================================================================
-   Aynim - product row sliders ("پیشنهادات ویژه" and "تخفیفات")
-   The arrow moves a window over the cards: as many cards are shown as the
-   grid has columns (4 on desktop, fewer on small screens).
-   ========================================================================== */
+/* Horizontal product rails on the homepage */
+(function () {
+  'use strict';
 
-'use strict';
+  function initShowcases() {
+    document.querySelectorAll('.showcase').forEach(function (showcase) {
+      var track = showcase.querySelector('.showcase__track');
+      var next = showcase.querySelector('.showcase__next');
+      var prev = showcase.querySelector('.showcase__prev');
 
-document.querySelectorAll('.showcase').forEach((row) => {
-  const cards = [...row.querySelectorAll('.card')];
-  const nextButton = row.querySelector('.showcase__next');
-  const promo = row.querySelector('.showcase__promo');
-  let start = 0;
+      if (!track) return;
 
-  /* Cards that fit = grid columns, minus the promo box while it is visible */
-  function visibleCount() {
-    const columns = getComputedStyle(row).gridTemplateColumns.split(' ').length;
-    const promoShown = promo && getComputedStyle(promo).display !== 'none';
+      track.querySelectorAll(':scope > .card').forEach(function (card) {
+        card.hidden = false;
+        card.removeAttribute('hidden');
+      });
 
-    return columns - (promoShown ? 1 : 0);
-  }
+      function updateArrows() {
+        var hasOverflow = track.scrollWidth > track.clientWidth + 4;
 
-  /* Show `count` cards beginning at `start`, hide the rest */
-  function render() {
-    const count = visibleCount();
+        [next, prev].forEach(function (button) {
+          if (button) button.disabled = !hasOverflow;
+        });
+      }
 
-    cards.forEach((card, index) => {
-      const position = (index - start + cards.length) % cards.length;
-      card.hidden = position >= count;
+      function scrollTrack(direction) {
+        var distance = Math.max(track.clientWidth * 0.8, 220);
+
+        track.scrollBy({
+          left: direction * distance,
+          behavior: 'smooth'
+        });
+      }
+
+      if (next) {
+        next.addEventListener('click', function () {
+          scrollTrack(1);
+        });
+      }
+
+      if (prev) {
+        prev.addEventListener('click', function () {
+          scrollTrack(-1);
+        });
+      }
+
+      track.addEventListener('scroll', updateArrows, { passive: true });
+
+      window.addEventListener('resize', updateArrows);
+
+      if (window.MutationObserver) {
+        var observer = new MutationObserver(function () {
+          window.requestAnimationFrame(updateArrows);
+        });
+
+        observer.observe(track, { childList: true });
+      }
+
+      window.requestAnimationFrame(updateArrows);
     });
   }
 
-  nextButton.addEventListener('click', () => {
-    start = (start + 1) % cards.length;
-    render();
-
-    // Replay the slide-in animation
-    row.classList.remove('is-sliding');
-    void row.offsetWidth;
-    row.classList.add('is-sliding');
-  });
-
-  window.addEventListener('resize', render);
-  render();
-});
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initShowcases);
+  } else {
+    initShowcases();
+  }
+})();

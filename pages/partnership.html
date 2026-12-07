@@ -1,21 +1,25 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>همکاری در فروش | Aynim</title>
     <!-- Favicon -->
-    <link rel="icon" href="../assets/images/aynim-high-resolution-logo.png">
-    <link rel="shortcut icon" href="../assets/images/favicon.png" type="image/x-icon">
+    <link rel="icon" href="../assets/images/aynim-high-resolution-logo.png" />
+    <link
+      rel="shortcut icon"
+      href="../assets/images/favicon.png"
+      type="image/x-icon"
+    />
     <!-- Remix Icon -->
-    <link rel="stylesheet" href="../assets/icons/remixicon/remixicon.css">
+    <link rel="stylesheet" href="../assets/icons/remixicon/remixicon.css" />
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/responsive.css">
-    <link rel="stylesheet" href="../css/inner.css">
-    <link rel="stylesheet" href="../css/auth.css">
-    <link rel="stylesheet" href="../css/info.css">
-    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/inner.css" />
+    <link rel="stylesheet" href="../css/auth.css" />
+    <link rel="stylesheet" href="../css/info.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
     <style>
       .form-card select.field__input {
         appearance: none;
@@ -28,195 +32,334 @@
         background-size: 1rem;
       }
     </style>
-</head>
-<body>
-  <div class="page-loader" aria-hidden="true"><span class="page-loader__mark">AYNIM</span><span class="page-loader__spinner"></span></div>
-
-  <!-- Header -->
-  <header class="header">
-    <div class="container header__top">
-      <a href="../index.html" class="header__logo"><img src="../assets/images/aynim-high-resolution-logo.png" alt="Aynim"></a>
-
-      <form class="search" role="search" action="shop.html">
-        <input class="search__input" type="search" name="q" placeholder="جستجوی محصولات">
-        <button class="search__btn" aria-label="جستجو"><img src="../assets/icons/search.svg" alt=""></button>
-      </form>
-
-      <div class="header__actions">
-        <a href="wishlist.html" class="icon-btn" aria-label="علاقه‌مندی‌ها">
-          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.800-8 11-8 11z"/></svg>
-        </a>
-        <a href="login.html" class="btn btn--primary btn--sm"><img src="../assets/icons/account.svg" alt="">ورود / ثبت نام</a>
-        <a href="cart.html" class="cart" aria-label="سبد خرید"><img src="../assets/icons/shopping-bag.svg" alt=""><span class="cart__count">۰</span></a>
-      </div>
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <span class="page-loader__mark">AYNIM</span
+      ><span class="page-loader__spinner"></span>
     </div>
 
-    <nav class="container nav">
-      <a href="shop.html" class="btn btn--primary">دسته بندی محصولات</a>
-      <ul class="nav__list">
-        <li><a href="../index.html"><img src="../assets/icons/home.svg" alt="">صفحه اصلی</a></li>
-        <li><a href="shop.html"><img src="../assets/icons/shop.svg" alt="">فروشگاه</a></li>
-        <li><a href="blog.html"><img src="../assets/icons/blog.svg" alt="">بلاگ</a></li>
-        <li><a href="faq.html"><img src="../assets/icons/message-chat.svg" alt="">سوالات متداول</a></li>
-      </ul>
-      <a href="partnership.html" class="btn btn--dark btn--sm"><img src="../assets/icons/notification.svg" alt="">همکاری در فروش</a>
-    </nav>
-  </header>
+    <!-- Header -->
+    <header class="header">
+      <div class="container header__top">
+        <a href="../index.html" class="header__logo"
+          ><img
+            src="../assets/images/aynim-high-resolution-logo.png"
+            alt="Aynim"
+        /></a>
 
+        <form class="search" role="search" action="shop.html">
+          <input
+            class="search__input"
+            type="search"
+            name="q"
+            placeholder="جستجوی محصولات"
+          />
+          <button class="search__btn" aria-label="جستجو">
+            <img src="../assets/icons/search.svg" alt="" />
+          </button>
+        </form>
 
-  <main class="container">
-
-    <nav class="breadcrumb" aria-label="مسیر صفحه">
-      <ol>
-        <li><a href="../index.html">خانه</a></li>
-        <li aria-current="page">همکاری در فروش</li>
-      </ol>
-    </nav>
-
-    <header class="intro">
-      <h1 class="intro__title">همکاری در فروش آینیم</h1>
-      <p class="intro__text">اگر فروشگاه یا پیج فروش دارید، با ما همکاری کنید و محصولات آینیم را با سود مناسب بفروشید.</p>
-    </header>
-
-    <ul class="perks-grid">
-        <li class="perk"><i class="ri-money-dollar-circle-line"></i><h3>سود مناسب</h3><p>قیمت همکاری ویژه برای همه همکاران</p></li>
-        <li class="perk"><i class="ri-truck-line"></i><h3>ارسال سریع</h3><p>ارسال مستقیم سفارش به مشتری شما</p></li>
-        <li class="perk"><i class="ri-customer-service-2-line"></i><h3>پشتیبانی</h3><p>پاسخگویی در همه روزهای هفته</p></li>
-    </ul>
-
-    <section class="form-card">
-      <h2 class="form-card__title">فرم درخواست همکاری</h2>
-      <form class="form-card__grid">
-        <label class="field"><span class="field__label">نام و نام خانوادگی</span><input class="field__input" type="text" placeholder="" required></label>
-        <label class="field"><span class="field__label">شماره موبایل</span><input class="field__input" type="tel" placeholder="۰۹۱۲۳۴۵۶۷۸۹" required></label>
-        <label class="field"><span class="field__label">شهر</span><input class="field__input" type="text" placeholder="" required></label>
-        <label class="field"><span class="field__label">نوع فعالیت</span><select class="field__input"><option>فروشگاه حضوری</option><option>فروشگاه اینترنتی</option><option>پیج اینستاگرام</option></select></label>
-        <label class="field wide"><span class="field__label">توضیحات (اختیاری)</span><textarea class="field__input" rows="3"></textarea></label>
-        <button class="btn btn--primary wide">ارسال درخواست</button>
-      </form>
-    </section>
-  </main>
-
-  <!-- Newsletter -->
-  <section class="newsletter">
-    <form class="container newsletter__form">
-      <h2 class="newsletter__title">دریافت خبر از آینیم</h2>
-      <input class="newsletter__input" type="email" placeholder="ایمیل خود را وارد کنید" required>
-      <button class="btn btn--success">ارسال</button>
-    </form>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer__grid">
-      <div class="footer__about">
-        <img src="../assets/images/aynim-high-resolution-logo.png" alt="Aynim" class="footer__logo">
-        <p>به فروشگاه آنلاین آینیم خوش آمدید. در فروشگاه ما انواع لباس و کیف و کفش مردانه و زنانه موجود می باشد لطفا از محصولات ما دیدن نمایید.</p>
-        <p>برای دریافت اطلاعات فروشگاه به پیج اینستاگرام فروشگاه به آدرس زیر مراجعه کنید</p>
-        <a href="https://www.instagram.com/aynim/" target="_blank" rel="noopener" class="footer__social"><img class="footer__social-icon" src="../assets/icons/Insta.svg" alt="">AYNIM</a>
-      </div>
-
-      <nav class="footer__col">
-        <h3>لینک های کاربردی</h3>
-        <ul class="footer__links">
-            <li>
-                <a href="../index.html">
-                    <i class="ri-arrow-left-s-line"></i>
-                    خانه
-                </a>
-            </li>
-
-            <li>
-                <a href="shop.html">
-                    <i class="ri-arrow-left-s-line"></i>
-                    همه محصولات
-                </a>
-            </li>
-
-            <li>
-                <a href="shop-men.html">
-                    <i class="ri-arrow-left-s-line"></i>
-                    لباس مردانه
-                </a>
-            </li>
-
-            <li>
-                <a href="shop-women.html">
-                    <i class="ri-arrow-left-s-line"></i>
-                    لباس زنانه
-                </a>
-            </li>
-        </ul>
-      </nav>
-
-      <div class="footer__col">
-        <h3>تماس با ما</h3>
-        <ul class="contact">
-          <li><img src="../assets/icons/phone.svg" alt=""><a href="tel:09017366405">09017366405</a></li>
-          <li><img src="../assets/icons/email.svg" alt=""><a href="mailto:aynim@gmail.com">aynim@gmail.com</a></li>
-          <li><img src="../assets/icons/map.svg" alt="">یزد - فروشگاه آینیم</li>
-        </ul>
-      </div>
-
-      <div class="footer__col">
-        <h3>نماد ها</h3>
-        <div class="trust">
-            <a href="https://www.zarinpal.com" target="_blank" rel="noopener"><img src="../assets/images/Zarin.png" alt="زرین پال"></a>
-            <a href="https://enamad.ir" target="_blank" rel="noopener"><img src="../assets/images/ENAMADpng.parspng.com_.png" alt="اینماد"></a>
+        <div class="header__actions">
+          <a href="wishlist.html" class="icon-btn" aria-label="علاقه‌مندی‌ها">
+            <svg
+              viewBox="0 0 24 24"
+              width="30"
+              height="30"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.800-8 11-8 11z"
+              />
+            </svg>
+          </a>
+          <a
+            data-auth-action
+            data-auth-guest="login.html"
+            data-auth-customer="../user/index.html"
+            data-auth-admin="../admin/index.html"
+            href="login.html"
+            class="btn btn--primary btn--sm"
+            ><img src="../assets/icons/account.svg" alt="" />ورود / ثبت نام</a
+          >
+          <a href="cart.html" class="cart" aria-label="سبد خرید"
+            ><img src="../assets/icons/shopping-bag.svg" alt="" /><span
+              class="cart__count"
+              >۰</span
+            ></a
+          >
         </div>
       </div>
 
-      <nav class="footer__col">
-        <h3>راهنمای کاربر</h3>
-        <ul class="footer__links">
-            <li>
-                <a href="help.html#account">
-                    <i class="ri-arrow-left-s-line"></i>
-                    نحوه ساخت حساب
-                </a>
-            </li>
-
-            <li>
-                <a href="help.html#order">
-                    <i class="ri-arrow-left-s-line"></i>
-                    نحوه ثبت سفارش
-                </a>
-            </li>
-
-            <li>
-                <a href="help.html#complaint">
-                    <i class="ri-arrow-left-s-line"></i>
-                    ثبت شکایت
-                </a>
-            </li>
+      <nav class="container nav">
+        <a href="shop.html" class="btn btn--primary">دسته بندی محصولات</a>
+        <ul class="nav__list">
+          <li>
+            <a href="../index.html"
+              ><img src="../assets/icons/home.svg" alt="" />صفحه اصلی</a
+            >
+          </li>
+          <li>
+            <a href="shop.html"
+              ><img src="../assets/icons/shop.svg" alt="" />فروشگاه</a
+            >
+          </li>
+          <li>
+            <a href="blog.html"
+              ><img src="../assets/icons/blog.svg" alt="" />بلاگ</a
+            >
+          </li>
+          <li>
+            <a href="faq.html"
+              ><img src="../assets/icons/message-chat.svg" alt="" />سوالات
+              متداول</a
+            >
+          </li>
         </ul>
+        <a href="partnership.html" class="btn btn--dark btn--sm"
+          ><img src="../assets/icons/notification.svg" alt="" />همکاری در
+          فروش</a
+        >
+      </nav>
+    </header>
+
+    <main class="container">
+      <nav class="breadcrumb" aria-label="مسیر صفحه">
+        <ol>
+          <li><a href="../index.html">خانه</a></li>
+          <li aria-current="page">همکاری در فروش</li>
+        </ol>
       </nav>
 
-      <nav class="footer__col">
-        <h3>سوالات متداول</h3>
-        <ul class="footer__links">
+      <header class="intro">
+        <h1 class="intro__title">همکاری در فروش آینیم</h1>
+        <p class="intro__text">
+          اگر فروشگاه یا پیج فروش دارید، با ما همکاری کنید و محصولات آینیم را با
+          سود مناسب بفروشید.
+        </p>
+      </header>
+
+      <ul class="perks-grid">
+        <li class="perk">
+          <i class="ri-money-dollar-circle-line"></i>
+          <h3>سود مناسب</h3>
+          <p>قیمت همکاری ویژه برای همه همکاران</p>
+        </li>
+        <li class="perk">
+          <i class="ri-truck-line"></i>
+          <h3>ارسال سریع</h3>
+          <p>ارسال مستقیم سفارش به مشتری شما</p>
+        </li>
+        <li class="perk">
+          <i class="ri-customer-service-2-line"></i>
+          <h3>پشتیبانی</h3>
+          <p>پاسخگویی در همه روزهای هفته</p>
+        </li>
+      </ul>
+
+      <section class="form-card">
+        <h2 class="form-card__title">فرم درخواست همکاری</h2>
+        <form class="form-card__grid">
+          <label class="field"
+            ><span class="field__label">نام و نام خانوادگی</span
+            ><input class="field__input" type="text" placeholder="" required
+          /></label>
+          <label class="field"
+            ><span class="field__label">شماره موبایل</span
+            ><input
+              class="field__input"
+              type="tel"
+              placeholder="۰۹۱۲۳۴۵۶۷۸۹"
+              required
+          /></label>
+          <label class="field"
+            ><span class="field__label">شهر</span
+            ><input class="field__input" type="text" placeholder="" required
+          /></label>
+          <label class="field"
+            ><span class="field__label">نوع فعالیت</span
+            ><select class="field__input">
+              <option>فروشگاه حضوری</option>
+              <option>فروشگاه اینترنتی</option>
+              <option>پیج اینستاگرام</option>
+            </select></label
+          >
+          <label class="field wide"
+            ><span class="field__label">توضیحات (اختیاری)</span
+            ><textarea class="field__input" rows="3"></textarea>
+          </label>
+          <button class="btn btn--primary wide">ارسال درخواست</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <form class="container newsletter__form">
+        <h2 class="newsletter__title">دریافت خبر از آینیم</h2>
+        <input
+          class="newsletter__input"
+          type="email"
+          placeholder="ایمیل خود را وارد کنید"
+          required
+        />
+        <button class="btn btn--success">ارسال</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__about">
+          <img
+            src="../assets/images/aynim-high-resolution-logo.png"
+            alt="Aynim"
+            class="footer__logo"
+          />
+          <p>
+            به فروشگاه آنلاین آینیم خوش آمدید. در فروشگاه ما انواع لباس و کیف و
+            کفش مردانه و زنانه موجود می باشد لطفا از محصولات ما دیدن نمایید.
+          </p>
+          <p>
+            برای دریافت اطلاعات فروشگاه به پیج اینستاگرام فروشگاه به آدرس زیر
+            مراجعه کنید
+          </p>
+          <a
+            href="https://www.instagram.com/aynim/"
+            target="_blank"
+            rel="noopener"
+            class="footer__social"
+            ><img
+              class="footer__social-icon"
+              src="../assets/icons/Insta.svg"
+              alt=""
+            />AYNIM</a
+          >
+        </div>
+
+        <nav class="footer__col">
+          <h3>لینک های کاربردی</h3>
+          <ul class="footer__links">
             <li>
-                <a href="faq.html#discount">
-                    <i class="ri-arrow-left-s-line"></i>
-                     چگونه کد تخفیف هارو داشته باشم؟
-                </a>
+              <a href="../index.html">
+                <i class="ri-arrow-left-s-line"></i>
+                خانه
+              </a>
             </li>
 
             <li>
-                <a href="faq.html#delivery">
-                    <i class="ri-arrow-left-s-line"></i>
-                     محصول کی به دستم می رسه؟
-                </a>
+              <a href="shop.html">
+                <i class="ri-arrow-left-s-line"></i>
+                همه محصولات
+              </a>
             </li>
 
+            <li>
+              <a href="shop-men.html">
+                <i class="ri-arrow-left-s-line"></i>
+                لباس مردانه
+              </a>
+            </li>
 
-        </ul>
-      </nav>
-    </div>
-    <p class="footer__copy">کلیه حقوق محفوظ و مربوط به آینیم می باشد</p>
-  </footer>
+            <li>
+              <a href="shop-women.html">
+                <i class="ri-arrow-left-s-line"></i>
+                لباس زنانه
+              </a>
+            </li>
+          </ul>
+        </nav>
 
-  <script src="../js/ui.js"></script>
-  <script src="../js/cart.js"></script>
-</body>
+        <div class="footer__col">
+          <h3>تماس با ما</h3>
+          <ul class="contact">
+            <li>
+              <img src="../assets/icons/phone.svg" alt="" /><a
+                href="tel:09017366405"
+                >09017366405</a
+              >
+            </li>
+            <li>
+              <img src="../assets/icons/email.svg" alt="" /><a
+                href="mailto:aynim@gmail.com"
+                >aynim@gmail.com</a
+              >
+            </li>
+            <li>
+              <img src="../assets/icons/map.svg" alt="" />یزد - فروشگاه آینیم
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>نماد ها</h3>
+          <div class="trust">
+            <a href="https://www.zarinpal.com" target="_blank" rel="noopener"
+              ><img src="../assets/images/Zarin.png" alt="زرین پال"
+            /></a>
+            <a href="https://enamad.ir" target="_blank" rel="noopener"
+              ><img
+                src="../assets/images/ENAMADpng.parspng.com_.png"
+                alt="اینماد"
+            /></a>
+          </div>
+        </div>
+
+        <nav class="footer__col">
+          <h3>راهنمای کاربر</h3>
+          <ul class="footer__links">
+            <li>
+              <a href="help.html#account">
+                <i class="ri-arrow-left-s-line"></i>
+                نحوه ساخت حساب
+              </a>
+            </li>
+
+            <li>
+              <a href="help.html#order">
+                <i class="ri-arrow-left-s-line"></i>
+                نحوه ثبت سفارش
+              </a>
+            </li>
+
+            <li>
+              <a href="help.html#complaint">
+                <i class="ri-arrow-left-s-line"></i>
+                ثبت شکایت
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col">
+          <h3>سوالات متداول</h3>
+          <ul class="footer__links">
+            <li>
+              <a href="faq.html#discount">
+                <i class="ri-arrow-left-s-line"></i>
+                چگونه کد تخفیف هارو داشته باشم؟
+              </a>
+            </li>
+
+            <li>
+              <a href="faq.html#delivery">
+                <i class="ri-arrow-left-s-line"></i>
+                محصول کی به دستم می رسه؟
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer__copy">کلیه حقوق محفوظ و مربوط به آینیم می باشد</p>
+    </footer>
+
+    <script src="../js/ui.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/storefront-banner.js"></script>
+    <script src="../js/storefront-settings.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/auth-ui.js"></script>
+  </body>
 </html>

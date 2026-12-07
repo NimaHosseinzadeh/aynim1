@@ -1,274 +1,397 @@
-<!DOCTYPE html>
-<html lang="fa" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+
+<html dir="rtl" lang="fa">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
     <title>شلوار | Aynim</title>
     <!-- Favicon -->
-    <link rel="icon" href="../assets/images/aynim-high-resolution-logo.png">
-    <link rel="shortcut icon" href="../assets/images/favicon.png" type="image/x-icon">
+    <link href="../assets/images/aynim-high-resolution-logo.png" rel="icon" />
+    <link
+      href="../assets/images/favicon.png"
+      rel="shortcut icon"
+      type="image/x-icon"
+    />
     <!-- Remix Icon -->
-    <link rel="stylesheet" href="../assets/icons/remixicon/remixicon.css">
+    <link href="../assets/icons/remixicon/remixicon.css" rel="stylesheet" />
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/responsive.css">
-    <link rel="stylesheet" href="../css/inner.css">
-    <link rel="stylesheet" href="../css/shop.css">
-    <link rel="stylesheet" href="../css/animations.css">
-</head>
-<body>
-  <div class="page-loader" aria-hidden="true"><span class="page-loader__mark">AYNIM</span><span class="page-loader__spinner"></span></div>
-
-  <!-- Header -->
-  <header class="header">
-    <div class="container header__top">
-      <a href="../index.html" class="header__logo"><img src="../assets/images/aynim-high-resolution-logo.png" alt="Aynim"></a>
-
-      <form class="search" role="search" action="shop.html">
-        <input class="search__input" type="search" name="q" placeholder="جستجوی محصولات">
-        <button class="search__btn" aria-label="جستجو"><img src="../assets/icons/search.svg" alt=""></button>
-      </form>
-
-      <div class="header__actions">
-        <a href="wishlist.html" class="icon-btn" aria-label="علاقه‌مندی‌ها">
-          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.800-8 11-8 11z"/></svg>
-        </a>
-        <a href="login.html" class="btn btn--primary btn--sm"><img src="../assets/icons/account.svg" alt="">ورود / ثبت نام</a>
-        <a href="cart.html" class="cart" aria-label="سبد خرید"><img src="../assets/icons/shopping-bag.svg" alt=""><span class="cart__count">۰</span></a>
-      </div>
+    <link href="../css/style.css" rel="stylesheet" />
+    <link href="../css/responsive.css" rel="stylesheet" />
+    <link href="../css/inner.css" rel="stylesheet" />
+    <link href="../css/shop.css" rel="stylesheet" />
+    <link href="../css/animations.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div aria-hidden="true" class="page-loader">
+      <span class="page-loader__mark">AYNIM</span
+      ><span class="page-loader__spinner"></span>
     </div>
-
-    <nav class="container nav">
-      <a href="shop.html" class="btn btn--primary">دسته بندی محصولات</a>
-      <ul class="nav__list">
-        <li><a href="../index.html"><img src="../assets/icons/home.svg" alt="">صفحه اصلی</a></li>
-        <li><a href="shop.html" class="is-active"><img src="../assets/icons/shop.svg" alt="">فروشگاه</a></li>
-        <li><a href="blog.html"><img src="../assets/icons/blog.svg" alt="">بلاگ</a></li>
-        <li><a href="faq.html"><img src="../assets/icons/message-chat.svg" alt="">سوالات متداول</a></li>
-      </ul>
-      <a href="partnership.html" class="btn btn--dark btn--sm"><img src="../assets/icons/notification.svg" alt="">همکاری در فروش</a>
-    </nav>
-  </header>
-
-
-  <main class="container">
-
-    <!-- Breadcrumb -->
-    <nav class="breadcrumb" aria-label="مسیر صفحه">
-      <ol>
-        <li><a href="../index.html">خانه</a></li>
-        <li><a href="shop.html">فروشگاه</a></li>
-        <li aria-current="page">شلوار</li>
-      </ol>
-    </nav>
-
-    <div class="page-head">
-      <h1 class="page-head__title">شلوار</h1>
-      <p class="page-head__count">۲ محصول</p>
-    </div>
-
-    <div class="shop">
-
-      <!-- Filters -->
-      <aside class="filter" aria-label="فیلتر محصولات">
-        <form>
-          <details class="filter__group" open>
-            <summary>دسته بندی</summary>
-            <ul class="filter__list">
-              <li><label><input type="checkbox"> لباس زنانه</label></li>
-              <li><label><input type="checkbox"> لباس مردانه</label></li>
-              <li><label><input type="checkbox"> لباس بچه‌گانه</label></li>
-              <li><label><input type="checkbox"> فروش ویژه</label></li>
-            </ul>
-          </details>
-
-          <details class="filter__group" open>
-            <summary>محدوده قیمت (تومان)</summary>
-            <div class="filter__price">
-              <input type="number" placeholder="از" min="0" aria-label="حداقل قیمت">
-              <input type="number" placeholder="تا" min="0" aria-label="حداکثر قیمت">
-            </div>
-          </details>
-
-          <details class="filter__group" open>
-            <summary>رنگ</summary>
-            <div class="swatches">
-              <label><input type="checkbox" aria-label="مشکی"><span style="background:#222"></span></label>
-              <label><input type="checkbox" aria-label="آبی"><span style="background:#3d6bd1"></span></label>
-              <label><input type="checkbox" aria-label="قرمز"><span style="background:#b0323c"></span></label>
-              <label><input type="checkbox" aria-label="سبز"><span style="background:#5cb88a"></span></label>
-              <label><input type="checkbox" aria-label="صورتی"><span style="background:#c47fb0"></span></label>
-              <label><input type="checkbox" aria-label="کرم"><span style="background:#e8a35c"></span></label>
-            </div>
-          </details>
-
-          <details class="filter__group" open>
-            <summary>سایز</summary>
-            <div class="sizes">
-              <label><input type="checkbox"><span>S</span></label>
-              <label><input type="checkbox"><span>M</span></label>
-              <label><input type="checkbox"><span>L</span></label>
-              <label><input type="checkbox"><span>XL</span></label>
-              <label><input type="checkbox"><span>XXL</span></label>
-            </div>
-          </details>
-
-          <button class="btn btn--primary filter__submit">اعمال فیلتر</button>
+    <!-- Header -->
+    <header class="header">
+      <div class="container header__top">
+        <a class="header__logo" href="../index.html"
+          ><img
+            alt="Aynim"
+            src="../assets/images/aynim-high-resolution-logo.png"
+        /></a>
+        <form action="shop.html" class="search" role="search">
+          <input
+            class="search__input"
+            name="q"
+            placeholder="جستجوی محصولات"
+            type="search"
+          />
+          <button aria-label="جستجو" class="search__btn">
+            <img alt="" src="../assets/icons/search.svg" />
+          </button>
         </form>
-      </aside>
-
-      <!-- Products -->
-      <section class="catalog">
-        <div class="toolbar">
-          <span class="toolbar__label">مرتب‌سازی:</span>
-          <ul class="toolbar__sort">
-            <li><a href="#" class="is-active">جدیدترین</a></li>
-            <li><a href="#">پربازدیدترین</a></li>
-            <li><a href="#">ارزان‌ترین</a></li>
-            <li><a href="#">گران‌ترین</a></li>
+        <div class="header__actions">
+          <a aria-label="علاقه‌مندی‌ها" class="icon-btn" href="wishlist.html">
+            <svg
+              fill="none"
+              height="30"
+              stroke="currentColor"
+              stroke-width="2"
+              viewbox="0 0 24 24"
+              width="30"
+            >
+              <path
+                d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.800-8 11-8 11z"
+              ></path>
+            </svg>
+          </a>
+          <a
+            data-auth-action
+            data-auth-guest="login.html"
+            data-auth-customer="../user/index.html"
+            data-auth-admin="../admin/index.html"
+            class="btn btn--primary btn--sm"
+            href="login.html"
+            ><img alt="" src="../assets/icons/account.svg" />ورود / ثبت نام</a
+          >
+          <a aria-label="سبد خرید" class="cart" href="cart.html"
+            ><img alt="" src="../assets/icons/shopping-bag.svg" /><span
+              class="cart__count"
+              >۰</span
+            ></a
+          >
+        </div>
+      </div>
+      <nav class="container nav">
+        <a class="btn btn--primary" href="shop.html">دسته بندی محصولات</a>
+        <ul class="nav__list">
+          <li>
+            <a href="../index.html"
+              ><img alt="" src="../assets/icons/home.svg" />صفحه اصلی</a
+            >
+          </li>
+          <li>
+            <a class="is-active" href="shop.html"
+              ><img alt="" src="../assets/icons/shop.svg" />فروشگاه</a
+            >
+          </li>
+          <li>
+            <a href="blog.html"
+              ><img alt="" src="../assets/icons/blog.svg" />بلاگ</a
+            >
+          </li>
+          <li>
+            <a href="faq.html"
+              ><img alt="" src="../assets/icons/message-chat.svg" />سوالات
+              متداول</a
+            >
+          </li>
+        </ul>
+        <a class="btn btn--dark btn--sm" href="partnership.html"
+          ><img alt="" src="../assets/icons/notification.svg" />همکاری در
+          فروش</a
+        >
+      </nav>
+    </header>
+    <main class="container">
+      <!-- Breadcrumb -->
+      <nav aria-label="مسیر صفحه" class="breadcrumb">
+        <ol>
+          <li><a href="../index.html">خانه</a></li>
+          <li><a href="shop.html">فروشگاه</a></li>
+          <li aria-current="page">شلوار</li>
+        </ol>
+      </nav>
+      <div class="page-head">
+        <h1 class="page-head__title">شلوار</h1>
+        <p class="page-head__count">۲ محصول</p>
+      </div>
+      <div class="shop">
+        <!-- Filters -->
+        <aside aria-label="فیلتر محصولات" class="filter">
+          <form>
+            <details class="filter__group" open="">
+              <summary>دسته بندی</summary>
+              <ul class="filter__list">
+                <li>
+                  <label><input type="checkbox" /> لباس زنانه</label>
+                </li>
+                <li>
+                  <label><input type="checkbox" /> لباس مردانه</label>
+                </li>
+                <li>
+                  <label><input type="checkbox" /> لباس بچه‌گانه</label>
+                </li>
+                <li>
+                  <label><input type="checkbox" /> فروش ویژه</label>
+                </li>
+              </ul>
+            </details>
+            <details class="filter__group" open="">
+              <summary>محدوده قیمت (تومان)</summary>
+              <div class="filter__price">
+                <input
+                  aria-label="حداقل قیمت"
+                  min="0"
+                  placeholder="از"
+                  type="number"
+                />
+                <input
+                  aria-label="حداکثر قیمت"
+                  min="0"
+                  placeholder="تا"
+                  type="number"
+                />
+              </div>
+            </details>
+            <details class="filter__group" open="">
+              <summary>رنگ</summary>
+              <div class="swatches">
+                <label
+                  ><input aria-label="مشکی" type="checkbox" /><span
+                    style="background: #222"
+                  ></span
+                ></label>
+                <label
+                  ><input aria-label="آبی" type="checkbox" /><span
+                    style="background: #3d6bd1"
+                  ></span
+                ></label>
+                <label
+                  ><input aria-label="قرمز" type="checkbox" /><span
+                    style="background: #b0323c"
+                  ></span
+                ></label>
+                <label
+                  ><input aria-label="سبز" type="checkbox" /><span
+                    style="background: #5cb88a"
+                  ></span
+                ></label>
+                <label
+                  ><input aria-label="صورتی" type="checkbox" /><span
+                    style="background: #c47fb0"
+                  ></span
+                ></label>
+                <label
+                  ><input aria-label="کرم" type="checkbox" /><span
+                    style="background: #e8a35c"
+                  ></span
+                ></label>
+              </div>
+            </details>
+            <details class="filter__group" open="">
+              <summary>سایز</summary>
+              <div class="sizes">
+                <label><input type="checkbox" /><span>S</span></label>
+                <label><input type="checkbox" /><span>M</span></label>
+                <label><input type="checkbox" /><span>L</span></label>
+                <label><input type="checkbox" /><span>XL</span></label>
+                <label><input type="checkbox" /><span>XXL</span></label>
+              </div>
+            </details>
+            <button class="btn btn--primary filter__submit">اعمال فیلتر</button>
+          </form>
+        </aside>
+        <!-- Products -->
+        <section class="catalog">
+          <div class="toolbar">
+            <span class="toolbar__label">مرتب‌سازی:</span>
+            <ul class="toolbar__sort">
+              <li><a class="is-active" href="#">جدیدترین</a></li>
+              <li><a href="#">پربازدیدترین</a></li>
+              <li><a href="#">ارزان‌ترین</a></li>
+              <li><a href="#">گران‌ترین</a></li>
+            </ul>
+          </div>
+          <div class="products" data-storefront-products>
+            <a class="card" href="product/index.html?id=sh1">
+              <span class="card__badge">جدید</span>
+              <img alt="" class="card__img" src="../assets/images/sh1.jpg" />
+              <h3 class="card__title">شلوار مدل ۳۰۱</h3>
+              <p class="card__price">۱,۱۰۰,۰۰۰ تومان</p>
+            </a>
+            <a class="card" href="product/index.html?id=sh2">
+              <span class="card__badge">جدید</span>
+              <img alt="" class="card__img" src="../assets/images/sh2.jpg" />
+              <h3 class="card__title">شلوار مدل ۳۰۲</h3>
+              <p class="card__price">۱,۲۶۰,۰۰۰ تومان</p>
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <form class="container newsletter__form">
+        <h2 class="newsletter__title">دریافت خبر از آینیم</h2>
+        <input
+          class="newsletter__input"
+          placeholder="ایمیل خود را وارد کنید"
+          required=""
+          type="email"
+        />
+        <button class="btn btn--success">ارسال</button>
+      </form>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__about">
+          <img
+            alt="Aynim"
+            class="footer__logo"
+            src="../assets/images/aynim-high-resolution-logo.png"
+          />
+          <p>
+            به فروشگاه آنلاین آینیم خوش آمدید. در فروشگاه ما انواع لباس و کیف و
+            کفش مردانه و زنانه موجود می باشد لطفا از محصولات ما دیدن نمایید.
+          </p>
+          <p>
+            برای دریافت اطلاعات فروشگاه به پیج اینستاگرام فروشگاه به آدرس زیر
+            مراجعه کنید
+          </p>
+          <a
+            class="footer__social"
+            href="https://www.instagram.com/aynim/"
+            rel="noopener"
+            target="_blank"
+            ><img
+              alt=""
+              class="footer__social-icon"
+              src="../assets/icons/Insta.svg"
+            />AYNIM</a
+          >
+        </div>
+        <nav class="footer__col">
+          <h3>لینک های کاربردی</h3>
+          <ul class="footer__links">
+            <li>
+              <a href="../index.html">
+                <i class="ri-arrow-left-s-line"></i>
+                خانه
+              </a>
+            </li>
+            <li>
+              <a href="shop.html">
+                <i class="ri-arrow-left-s-line"></i>
+                همه محصولات
+              </a>
+            </li>
+            <li>
+              <a href="shop-men.html">
+                <i class="ri-arrow-left-s-line"></i>
+                لباس مردانه
+              </a>
+            </li>
+            <li>
+              <a href="shop-women.html">
+                <i class="ri-arrow-left-s-line"></i>
+                لباس زنانه
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <div class="footer__col">
+          <h3>تماس با ما</h3>
+          <ul class="contact">
+            <li>
+              <img alt="" src="../assets/icons/phone.svg" /><a
+                href="tel:09017366405"
+                >09017366405</a
+              >
+            </li>
+            <li>
+              <img alt="" src="../assets/icons/email.svg" /><a
+                href="mailto:aynim@gmail.com"
+                >aynim@gmail.com</a
+              >
+            </li>
+            <li>
+              <img alt="" src="../assets/icons/map.svg" />یزد - فروشگاه آینیم
+            </li>
           </ul>
         </div>
-
-        <div class="products">
-          <a href="product/index.html?id=sh1" class="card">
-            <span class="card__badge">جدید</span>
-            <img class="card__img" src="../assets/images/sh1.jpg" alt="">
-            <h3 class="card__title">شلوار مدل ۳۰۱</h3>
-            <p class="card__price">۱,۱۰۰,۰۰۰ تومان</p>
-          </a>
-          <a href="product/index.html?id=sh2" class="card">
-            <span class="card__badge">جدید</span>
-            <img class="card__img" src="../assets/images/sh2.jpg" alt="">
-            <h3 class="card__title">شلوار مدل ۳۰۲</h3>
-            <p class="card__price">۱,۲۶۰,۰۰۰ تومان</p>
-          </a>
+        <div class="footer__col">
+          <h3>نماد ها</h3>
+          <div class="trust">
+            <a href="https://www.zarinpal.com" rel="noopener" target="_blank"
+              ><img alt="زرین پال" src="../assets/images/Zarin.png"
+            /></a>
+            <a href="https://enamad.ir" rel="noopener" target="_blank"
+              ><img
+                alt="اینماد"
+                src="../assets/images/ENAMADpng.parspng.com_.png"
+            /></a>
+          </div>
         </div>
-      </section>
-    </div>
-  </main>
-
-  <!-- Newsletter -->
-  <section class="newsletter">
-    <form class="container newsletter__form">
-      <h2 class="newsletter__title">دریافت خبر از آینیم</h2>
-      <input class="newsletter__input" type="email" placeholder="ایمیل خود را وارد کنید" required>
-      <button class="btn btn--success">ارسال</button>
-    </form>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer__grid">
-      <div class="footer__about">
-        <img src="../assets/images/aynim-high-resolution-logo.png" alt="Aynim" class="footer__logo">
-        <p>به فروشگاه آنلاین آینیم خوش آمدید. در فروشگاه ما انواع لباس و کیف و کفش مردانه و زنانه موجود می باشد لطفا از محصولات ما دیدن نمایید.</p>
-        <p>برای دریافت اطلاعات فروشگاه به پیج اینستاگرام فروشگاه به آدرس زیر مراجعه کنید</p>
-        <a href="https://www.instagram.com/aynim/" target="_blank" rel="noopener" class="footer__social"><img class="footer__social-icon" src="../assets/icons/Insta.svg" alt="">AYNIM</a>
+        <nav class="footer__col">
+          <h3>راهنمای کاربر</h3>
+          <ul class="footer__links">
+            <li>
+              <a href="help.html#account">
+                <i class="ri-arrow-left-s-line"></i>
+                نحوه ساخت حساب
+              </a>
+            </li>
+            <li>
+              <a href="help.html#order">
+                <i class="ri-arrow-left-s-line"></i>
+                نحوه ثبت سفارش
+              </a>
+            </li>
+            <li>
+              <a href="help.html#complaint">
+                <i class="ri-arrow-left-s-line"></i>
+                ثبت شکایت
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer__col">
+          <h3>سوالات متداول</h3>
+          <ul class="footer__links">
+            <li>
+              <a href="faq.html#discount">
+                <i class="ri-arrow-left-s-line"></i>
+                چگونه کد تخفیف هارو داشته باشم؟
+              </a>
+            </li>
+            <li>
+              <a href="faq.html#delivery">
+                <i class="ri-arrow-left-s-line"></i>
+                محصول کی به دستم می رسه؟
+              </a>
+            </li>
+          </ul>
+        </nav>
       </div>
-
-      <nav class="footer__col">
-        <h3>لینک های کاربردی</h3>
-        <ul class="footer__links">
-            <li>
-                <a href="../index.html">
-                    <i class="ri-arrow-left-s-line"></i>
-                    خانه
-                </a>
-            </li>
-
-            <li>
-                <a href="shop.html">
-                    <i class="ri-arrow-left-s-line"></i>
-                    همه محصولات
-                </a>
-            </li>
-
-            <li>
-                <a href="shop-men.html">
-                    <i class="ri-arrow-left-s-line"></i>
-                    لباس مردانه
-                </a>
-            </li>
-
-            <li>
-                <a href="shop-women.html">
-                    <i class="ri-arrow-left-s-line"></i>
-                    لباس زنانه
-                </a>
-            </li>
-        </ul>
-      </nav>
-
-      <div class="footer__col">
-        <h3>تماس با ما</h3>
-        <ul class="contact">
-          <li><img src="../assets/icons/phone.svg" alt=""><a href="tel:09017366405">09017366405</a></li>
-          <li><img src="../assets/icons/email.svg" alt=""><a href="mailto:aynim@gmail.com">aynim@gmail.com</a></li>
-          <li><img src="../assets/icons/map.svg" alt="">یزد - فروشگاه آینیم</li>
-        </ul>
-      </div>
-
-      <div class="footer__col">
-        <h3>نماد ها</h3>
-        <div class="trust">
-            <a href="https://www.zarinpal.com" target="_blank" rel="noopener"><img src="../assets/images/Zarin.png" alt="زرین پال"></a>
-            <a href="https://enamad.ir" target="_blank" rel="noopener"><img src="../assets/images/ENAMADpng.parspng.com_.png" alt="اینماد"></a>
-        </div>
-      </div>
-
-      <nav class="footer__col">
-        <h3>راهنمای کاربر</h3>
-        <ul class="footer__links">
-            <li>
-                <a href="help.html#account">
-                    <i class="ri-arrow-left-s-line"></i>
-                    نحوه ساخت حساب
-                </a>
-            </li>
-
-            <li>
-                <a href="help.html#order">
-                    <i class="ri-arrow-left-s-line"></i>
-                    نحوه ثبت سفارش
-                </a>
-            </li>
-
-            <li>
-                <a href="help.html#complaint">
-                    <i class="ri-arrow-left-s-line"></i>
-                    ثبت شکایت
-                </a>
-            </li>
-        </ul>
-      </nav>
-
-      <nav class="footer__col">
-        <h3>سوالات متداول</h3>
-        <ul class="footer__links">
-            <li>
-                <a href="faq.html#discount">
-                    <i class="ri-arrow-left-s-line"></i>
-                     چگونه کد تخفیف هارو داشته باشم؟
-                </a>
-            </li>
-
-            <li>
-                <a href="faq.html#delivery">
-                    <i class="ri-arrow-left-s-line"></i>
-                     محصول کی به دستم می رسه؟
-                </a>
-            </li>
-
-
-        </ul>
-      </nav>
-    </div>
-    <p class="footer__copy">کلیه حقوق محفوظ و مربوط به آینیم می باشد</p>
-  </footer>
-
-  <script src="../js/ui.js"></script>
-  <script src="../js/cart.js"></script>
-  <script src="../js/products-data.js"></script>
-  <script src="../js/wishlist.js"></script>
-</body>
+      <p class="footer__copy">کلیه حقوق محفوظ و مربوط به آینیم می باشد</p>
+    </footer>
+    <script src="../js/ui.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/products-data.js"></script>
+    <script src="../js/categories.js"></script>
+    <script src="../js/storefront-sync.js"></script>
+    <script src="../js/shop.js"></script>
+    <script src="../js/wishlist.js"></script>
+    <script src="../js/storefront-banner.js"></script>
+    <script src="../js/storefront-settings.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/auth-ui.js"></script>
+  </body>
 </html>

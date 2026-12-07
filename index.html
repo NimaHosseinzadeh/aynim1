@@ -1,405 +1,636 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Aynim | فروشگاه آنلاین پوشاک</title>
     <!-- Favicon -->
-    <link rel="icon" href="assets/images/aynim-high-resolution-logo.png">
-    <link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon">
+    <link rel="icon" href="assets/images/aynim-high-resolution-logo.png" />
+    <link
+      rel="shortcut icon"
+      href="assets/images/favicon.png"
+      type="image/x-icon"
+    />
     <!-- Remix Icon -->
-    <link rel="stylesheet" href="assets/icons/remixicon/remixicon.css">
+    <link rel="stylesheet" href="assets/icons/remixicon/remixicon.css" />
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="css/slider.css">
-    <link rel="stylesheet" href="css/animations.css">
-</head>
-<body>
-  <div class="page-loader" aria-hidden="true"><span class="page-loader__mark">AYNIM</span><span class="page-loader__spinner"></span></div>
-
-  <!-- Header -->
-  <header class="header">
-    <div class="container header__top">
-      <a href="index.html" class="header__logo"><img src="assets/images/aynim-high-resolution-logo.png" alt="Aynim"></a>
-
-      <form class="search" role="search" action="pages/shop.html">
-        <input class="search__input" type="search" name="q" placeholder="جستجوی محصولات">
-        <button class="search__btn" aria-label="جستجو"><img src="assets/icons/search.svg" alt=""></button>
-      </form>
-
-      <div class="header__actions">
-        <a href="pages/wishlist.html" class="icon-btn" aria-label="علاقه‌مندی‌ها">
-          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.800-8 11-8 11z"/></svg>
-        </a>
-        <a href="pages/login.html" class="btn btn--primary btn--sm"><img src="assets/icons/account.svg" alt="">ورود / ثبت نام</a>
-        <a href="pages/cart.html" class="cart" aria-label="سبد خرید"><img src="assets/icons/shopping-bag.svg" alt=""><span class="cart__count">۰</span></a>
-      </div>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/slider.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <span class="page-loader__mark">AYNIM</span
+      ><span class="page-loader__spinner"></span>
     </div>
 
-    <nav class="container nav">
-      <a href="pages/shop.html" class="btn btn--primary">دسته بندی محصولات</a>
-      <ul class="nav__list">
-        <li><a href="index.html"><img src="assets/icons/home.svg" alt="">صفحه اصلی</a></li>
-        <li><a href="pages/shop.html"><img src="assets/icons/shop.svg" alt="">فروشگاه</a></li>
-        <li><a href="pages/blog.html"><img src="assets/icons/blog.svg" alt="">بلاگ</a></li>
-        <li><a href="pages/faq.html"><img src="assets/icons/message-chat.svg" alt="">سوالات متداول</a></li>
-      </ul>
-      <a href="pages/partnership.html" class="btn btn--dark btn--sm"><img src="assets/icons/notification.svg" alt="">همکاری در فروش</a>
-    </nav>
-  </header>
+    <!-- Header -->
+    <header class="header">
+      <div class="container header__top">
+        <a href="index.html" class="header__logo"
+          ><img src="assets/images/aynim-high-resolution-logo.png" alt="Aynim"
+        /></a>
 
-  <main class="container">
+        <form class="search" role="search" action="pages/shop.html">
+          <input
+            class="search__input"
+            type="search"
+            name="q"
+            placeholder="جستجوی محصولات"
+          />
+          <button class="search__btn" aria-label="جستجو">
+            <img src="assets/icons/search.svg" alt="" />
+          </button>
+        </form>
 
-    <!-- Hero slider (js/slider.js) -->
-    <section class="hero">
-      <div class="hero__slide">
-        <img class="hero__img" src="assets/images/slider-1.jpg" alt="تخفیف ۷۰ درصدی کوتون" width="950" height="460">
-        <a href="pages/shop-sale.html" class="hero__btn">انتخاب</a>
-      </div>
-      <div class="hero__slide" hidden>
-        <img class="hero__img" src="assets/images/slider-2.jpg" alt="کالکشن تابستانی کوتون" width="950" height="460">
-        <a href="pages/shop-sale.html" class="hero__btn">انتخاب</a>
-      </div>
-      <div class="hero__slide" hidden>
-        <img class="hero__img" src="assets/images/slider-3.jpg" alt="استایل فصل جدید کوتون" width="950" height="460">
-        <a href="pages/shop.html" class="hero__btn">انتخاب</a>
-      </div>
-      <button class="hero__next" aria-label="اسلاید بعدی">&#10094;</button>
-    </section>
-    <div class="dots">
-      <button class="dots__item is-active" aria-label="اسلاید ۱"></button>
-      <button class="dots__item" aria-label="اسلاید ۲"></button>
-      <button class="dots__item" aria-label="اسلاید ۳"></button>
-    </div>
-
-    <!-- Quick categories -->
-    <ul class="quick">
-      <li><a href="pages/shop-shirt.html" class="quick__item"><img src="assets/icons/uniform.svg" alt=""><span>پیراهن</span></a></li>
-      <li><a href="pages/shop-pants.html" class="quick__item"><img src="assets/icons/jeans.svg" alt=""><span>شلوار</span></a></li>
-      <li><a href="pages/shop-hoodie.html" class="quick__item"><img src="assets/icons/hoodie.svg" alt=""><span>هودی</span></a></li>
-      <li><a href="pages/shop-coat.html" class="quick__item"><img src="assets/icons/raincoat.svg" alt=""><span>کت</span></a></li>
-    </ul>
-
-    <!-- Main categories -->
-    <ul class="categories">
-      <li><a href="pages/shop-women.html"><img src="assets/images/01.jpg" alt="لباس زنانه"></a></li>
-      <li><a href="pages/shop-men.html"><img src="assets/images/02.jpg" alt="لباس مردانه"></a></li>
-      <li><a href="pages/shop-sale.html"><img src="assets/images/03.jpg" alt="فروش ویژه"></a></li>
-      <li><a href="pages/shop-kids.html"><img src="assets/images/04.jpg" alt="لباس بچه‌گانه"></a></li>
-    </ul>
-
-    <!-- Newest products -->
-    <section class="section">
-      <h2 class="section__title">جدیدترین ها</h2>
-      <div class="showcase showcase--purple">
-        <a href="pages/shop-sale.html" class="showcase__promo"><h3>پیشنهادات ویژه</h3><img src="assets/images/box.jpg" alt=""></a>
-
-        <a href="pages/product/index.html?id=014" class="card">
-          <span class="card__badge">جدید</span>
-          <img class="card__img" src="assets/images/014.jpg" alt="">
-          <h3 class="card__title">تی شرت دو رو چاپ مردانه مدل ۰۳۷</h3>
-          <p class="card__price">۸۶۸,۰۰۰ تومان</p>
-        </a>
-        <a href="pages/product/index.html?id=013" class="card">
-          <span class="card__badge">جدید</span>
-          <img class="card__img" src="assets/images/013.jpg" alt="">
-          <h3 class="card__title">شمیز زنانه درسا مدل ۰۸۵۱</h3>
-          <del class="card__old">۷۲۰,۰۰۰</del>
-          <p class="card__price">۵۹۷,۰۰۰ تومان</p>
-        </a>
-        <a href="pages/product/index.html?id=012" class="card">
-          <span class="card__badge">جدید</span>
-          <img class="card__img" src="assets/images/012.jpg" alt="">
-          <h3 class="card__title">تی شرت آستین کوتاه یقه گرد مردانه مدل ۰۳۹</h3>
-          <p class="card__price">۸۸۷,۰۰۰ تومان</p>
-        </a>
-        <a href="pages/product/index.html?id=011" class="card">
-          <span class="card__badge">جدید</span>
-          <img class="card__img" src="assets/images/011.jpg" alt="">
-          <h3 class="card__title">ست تیشرت و شلوارک مردانه هایکا مدل ۰۸۴۶</h3>
-          <p class="card__price">۹۲۷,۰۰۰ تومان</p>
-        </a>
-
-                                
-        <a href="pages/product/index.html?id=ma1" class="card" hidden>
-          <span class="card__badge">جدید</span>
-          <img class="card__img" src="assets/images/ma1.jpg" alt="">
-          <h3 class="card__title">لباس مردانه مدل ۶۰۱</h3>
-          <p class="card__price">۷۴۰,۰۰۰ تومان</p>
-        </a>
-        <a href="pages/product/index.html?id=z1" class="card" hidden>
-          <span class="card__badge">جدید</span>
-          <img class="card__img" src="assets/images/z1.jpg" alt="">
-          <h3 class="card__title">لباس زنانه مدل ۵۰۱</h3>
-          <p class="card__price">۶۹۰,۰۰۰ تومان</p>
-        </a>
-        <a href="pages/product/index.html?id=h1" class="card" hidden>
-          <span class="card__badge">جدید</span>
-          <img class="card__img" src="assets/images/h1.jpg" alt="">
-          <h3 class="card__title">هودی کلاه‌دار مدل ۱۰۱</h3>
-          <p class="card__price">۱,۰۹۰,۰۰۰ تومان</p>
-        </a>
-        <a href="pages/product/index.html?id=p1" class="card" hidden>
-          <span class="card__badge">جدید</span>
-          <img class="card__img" src="assets/images/p1.jpg" alt="">
-          <h3 class="card__title">پیراهن مدل ۲۰۱</h3>
-          <p class="card__price">۷۸۰,۰۰۰ تومان</p>
-        </a>
-
-        <button class="showcase__next" aria-label="بعدی">&#10095;</button>
-      </div>
-    </section>
-
-    <!-- Wide banner -->
-    <a href="pages/shop-sale.html" class="banner"><img src="assets/images/1741077917.jpg" alt="تا ۷۰٪ تخفیف محصولات تکسایز"></a>
-
-    <!-- Banner slider -->
-    <section class="duo">
-      <a href="pages/shop.html"><img src="assets/images/download.jpg" alt="انواع دامن"></a>
-      <a href="pages/shop.html"><img src="assets/images/Sensi-Wide-Banner-1-768x264.jpg" alt="ست‌های پیشنهادی"></a>
-    </section>
-
-    <!-- Discounted products -->
-    <section class="section">
-      <h2 class="section__title">تخفیفات</h2>
-      <div class="showcase showcase--green">
-        <a href="pages/shop-sale.html" class="showcase__promo"><h3>تخفیفات شگفت انگیز</h3><img src="assets/images/box.jpg" alt=""></a>
-
-        <a href="pages/product/index.html?id=018" class="card">
-          <span class="card__badge">تخفیف</span>
-          <img class="card__img" src="assets/images/018.jpg" alt="">
-          <h3 class="card__title">سوییشرت پنبه ای دورس مردانه مدل ۰۷۶۸</h3>
-          <p class="card__price">۹۶۸,۰۰۰ تومان</p>
-          <div class="colors"><i style="background:#4a5568"></i><i style="background:#e8a35c"></i><i style="background:#2ecc40"></i></div>
-        </a>
-        <a href="pages/product/index.html?id=017" class="card">
-          <span class="card__badge">تخفیف</span>
-          <img class="card__img" src="assets/images/017.jpg" alt="">
-          <h3 class="card__title">سارافون مجلسی دخترانه</h3>
-          <del class="card__old">۲,۸۰۰,۰۰۰</del>
-          <p class="card__price">۱,۶۰۲,۰۰۰ تومان</p>
-          <div class="colors"><i style="background:#5cb88a"></i><i style="background:#8a6b6b"></i><i style="background:#ddd"></i></div>
-        </a>
-        <a href="pages/product/index.html?id=016" class="card">
-          <span class="card__badge">تخفیف</span>
-          <img class="card__img" src="assets/images/016.jpg" alt="">
-          <h3 class="card__title">شمیز کتان پایزه پایین هلال مدل ۰۶۳۳</h3>
-          <p class="card__price">۳,۸۰۷,۰۰۰ تومان</p>
-          <div class="colors"><i style="background:#c9b84a"></i><i style="background:#b0323c"></i><i style="background:#3d6bd1"></i></div>
-        </a>
-        <a href="pages/product/index.html?id=015" class="card">
-          <span class="card__badge">تخفیف</span>
-          <img class="card__img" src="assets/images/015.jpg" alt="">
-          <h3 class="card__title">ست بلوز شلوار پاییزه نیل خرگوش مدل ۰۶۳۱</h3>
-          <p class="card__price">۲,۴۷۰,۰۰۰ تومان</p>
-          <div class="colors"><i style="background:#c47fb0"></i></div>
-        </a>
-
-                                
-        <a href="pages/product/index.html?id=h2" class="card" hidden>
-          <span class="card__badge">تخفیف</span>
-          <img class="card__img" src="assets/images/h2.jpg" alt="">
-          <h3 class="card__title">هودی کلاه‌دار مدل ۱۰۲</h3>
-          <del class="card__old">۱,۴۸۰,۰۰۰</del>
-          <p class="card__price">۱,۱۸۰,۰۰۰ تومان</p>
-          <div class="colors"><i style="background:#8b93a1"></i><i style="background:#e8a35c"></i><i style="background:#b0323c"></i></div>
-        </a>
-        <a href="pages/product/index.html?id=p3" class="card" hidden>
-          <span class="card__badge">تخفیف</span>
-          <img class="card__img" src="assets/images/p3.jpg" alt="">
-          <h3 class="card__title">پیراهن مدل ۲۰۳</h3>
-          <del class="card__old">۱,۱۵۰,۰۰۰</del>
-          <p class="card__price">۹۲۰,۰۰۰ تومان</p>
-          <div class="colors"><i style="background:#b0323c"></i><i style="background:#eee"></i><i style="background:#5cb88a"></i></div>
-        </a>
-        <a href="pages/product/index.html?id=z3" class="card" hidden>
-          <span class="card__badge">تخفیف</span>
-          <img class="card__img" src="assets/images/z3.jpg" alt="">
-          <h3 class="card__title">لباس زنانه مدل ۵۰۳</h3>
-          <del class="card__old">۱,۱۸۰,۰۰۰</del>
-          <p class="card__price">۹۴۰,۰۰۰ تومان</p>
-          <div class="colors"><i style="background:#222"></i><i style="background:#3d6bd1"></i><i style="background:#c47fb0"></i></div>
-        </a>
-        <a href="pages/product/index.html?id=ma2" class="card" hidden>
-          <span class="card__badge">تخفیف</span>
-          <img class="card__img" src="assets/images/ma2.jpg" alt="">
-          <h3 class="card__title">لباس مردانه مدل ۶۰۲</h3>
-          <del class="card__old">۱,۱۰۰,۰۰۰</del>
-          <p class="card__price">۸۸۰,۰۰۰ تومان</p>
-          <div class="colors"><i style="background:#e8a35c"></i><i style="background:#b0323c"></i><i style="background:#eee"></i></div>
-        </a>
-
-        <button class="showcase__next" aria-label="بعدی">&#10095;</button>
-      </div>
-    </section>
-
-    <!-- Articles -->
-    <section class="section">
-      <h2 class="section__title">مقالات</h2>
-      <div class="posts">
-        <article class="post">
-          <img src="assets/images/m4.jpg" alt="">
-          <h3 class="post__title">شنل برند فرانسوی با استایل‌های کلاسیک و مدرن</h3>
-          <time class="post__date">مهر ۱۴۰۵</time>
-          <a href="pages/article.html" class="post__more">ادامه مطلب</a>
-        </article>
-        <article class="post">
-          <img src="assets/images/m3.jpg" alt="">
-          <h3 class="post__title">کت شلوار مازراتی برای مهمانی؛ دلیل محبوبیت ۵</h3>
-          <time class="post__date">مهر ۱۴۰۵</time>
-          <a href="pages/article.html" class="post__more">ادامه مطلب</a>
-        </article>
-        <article class="post">
-          <img src="assets/images/m2.jpg" alt="">
-          <h3 class="post__title">چطور لگ را با لباس‌های مختلف ست کنیم؟</h3>
-          <time class="post__date">مهر ۱۴۰۵</time>
-          <a href="pages/article.html" class="post__more">ادامه مطلب</a>
-        </article>
-        <article class="post">
-          <img src="assets/images/m1.jpg" alt="">
-          <h3 class="post__title">راهنمای خرید تیشرت زنانه مناسب؛ ویژگی‌هایی که باید بدانید</h3>
-          <time class="post__date">مهر ۱۴۰۵</time>
-          <a href="pages/article.html" class="post__more">ادامه مطلب</a>
-        </article>
-      </div>
-      <a href="pages/blog.html" class="btn btn--dark btn--sm posts__all">مشاهده همه</a>
-    </section>
-
-    <!-- Brands -->
-    <ul class="brands">
-      <li><img src="assets/images/b5.jpg" alt="Nizel"></li>
-      <li><img src="assets/images/b3.jpg" alt="Narian"></li>
-      <li><img src="assets/images/b4.jpg" alt="Arian"></li>
-      <li><img src="assets/images/b2.jpg" alt="Gordye"></li>
-      <li><img src="assets/images/b1.jpg" alt="Brands"></li>
-    </ul>
-  </main>
-
-  <!-- Newsletter -->
-  <section class="newsletter">
-    <form class="container newsletter__form">
-      <h2 class="newsletter__title">دریافت خبر از آینیم</h2>
-      <input class="newsletter__input" type="email" placeholder="ایمیل خود را وارد کنید" required>
-      <button class="btn btn--success">ارسال</button>
-    </form>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer__grid">
-      <div class="footer__about">
-        <img src="assets/images/aynim-high-resolution-logo.png" alt="Aynim" class="footer__logo">
-        <p>به فروشگاه آنلاین آینیم خوش آمدید. در فروشگاه ما انواع لباس و کیف و کفش مردانه و زنانه موجود می باشد لطفا از محصولات ما دیدن نمایید.</p>
-        <p>برای دریافت اطلاعات فروشگاه به پیج اینستاگرام فروشگاه به آدرس زیر مراجعه کنید</p>
-        <a href="https://www.instagram.com/aynim/" target="_blank" rel="noopener" class="footer__social"><img class="footer__social-icon" src="assets/icons/Insta.svg" alt="">AYNIM</a>
-      </div>
-
-      <nav class="footer__col">
-        <h3>لینک های کاربردی</h3>
-        <ul class="footer__links">
-            <li>
-                <a href="index.html">
-                    <i class="ri-arrow-left-s-line"></i>
-                    خانه
-                </a>
-            </li>
-
-            <li>
-                <a href="pages/shop.html">
-                    <i class="ri-arrow-left-s-line"></i>
-                    همه محصولات
-                </a>
-            </li>
-
-            <li>
-                <a href="pages/shop-men.html">
-                    <i class="ri-arrow-left-s-line"></i>
-                    لباس مردانه
-                </a>
-            </li>
-
-            <li>
-                <a href="pages/shop-women.html">
-                    <i class="ri-arrow-left-s-line"></i>
-                    لباس زنانه
-                </a>
-            </li>
-        </ul>
-      </nav>
-
-      <div class="footer__col">
-        <h3>تماس با ما</h3>
-        <ul class="contact">
-          <li><img src="assets/icons/phone.svg" alt=""><a href="tel:09017366405">09017366405</a></li>
-          <li><img src="assets/icons/email.svg" alt=""><a href="mailto:aynim@gmail.com">aynim@gmail.com</a></li>
-          <li><img src="assets/icons/map.svg" alt="">یزد - فروشگاه آینیم</li>
-        </ul>
-      </div>
-
-      <div class="footer__col">
-        <h3>نماد ها</h3>
-        <div class="trust">
-            <a href="https://www.zarinpal.com" target="_blank" rel="noopener"><img src="assets/images/Zarin.png" alt="زرین پال"></a>
-            <a href="https://enamad.ir" target="_blank" rel="noopener"><img src="assets/images/ENAMADpng.parspng.com_.png" alt="اینماد"></a>
+        <div class="header__actions">
+          <a
+            href="pages/wishlist.html"
+            class="icon-btn"
+            aria-label="علاقه‌مندی‌ها"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="30"
+              height="30"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.800-8 11-8 11z"
+              />
+            </svg>
+          </a>
+          <a
+            data-auth-action
+            data-auth-guest="pages/login.html"
+            data-auth-customer="user/index.html"
+            data-auth-admin="admin/index.html"
+            href="pages/login.html"
+            class="btn btn--primary btn--sm"
+            ><img src="assets/icons/account.svg" alt="" />ورود / ثبت نام</a
+          >
+          <a href="pages/cart.html" class="cart" aria-label="سبد خرید"
+            ><img src="assets/icons/shopping-bag.svg" alt="" /><span
+              class="cart__count"
+              >۰</span
+            ></a
+          >
         </div>
       </div>
 
-      <nav class="footer__col">
-        <h3>راهنمای کاربر</h3>
-        <ul class="footer__links">
-            <li>
-                <a href="pages/help.html#account">
-                    <i class="ri-arrow-left-s-line"></i>
-                    نحوه ساخت حساب
-                </a>
-            </li>
-
-            <li>
-                <a href="pages/help.html#order">
-                    <i class="ri-arrow-left-s-line"></i>
-                    نحوه ثبت سفارش
-                </a>
-            </li>
-
-            <li>
-                <a href="pages/help.html#complaint">
-                    <i class="ri-arrow-left-s-line"></i>
-                    ثبت شکایت
-                </a>
-            </li>
+      <nav class="container nav">
+        <a href="pages/shop.html" class="btn btn--primary">دسته بندی محصولات</a>
+        <ul class="nav__list">
+          <li>
+            <a href="index.html"
+              ><img src="assets/icons/home.svg" alt="" />صفحه اصلی</a
+            >
+          </li>
+          <li>
+            <a href="pages/shop.html"
+              ><img src="assets/icons/shop.svg" alt="" />فروشگاه</a
+            >
+          </li>
+          <li>
+            <a href="pages/blog.html"
+              ><img src="assets/icons/blog.svg" alt="" />بلاگ</a
+            >
+          </li>
+          <li>
+            <a href="pages/faq.html"
+              ><img src="assets/icons/message-chat.svg" alt="" />سوالات
+              متداول</a
+            >
+          </li>
         </ul>
+        <a href="pages/partnership.html" class="btn btn--dark btn--sm"
+          ><img src="assets/icons/notification.svg" alt="" />همکاری در فروش</a
+        >
       </nav>
+    </header>
 
-      <nav class="footer__col">
-        <h3>سوالات متداول</h3>
-        <ul class="footer__links">
+    <main class="container">
+      <!-- Hero slider (js/slider.js) -->
+      <section class="hero">
+        <div class="hero__slide">
+          <img
+            class="hero__img"
+            src="assets/images/slider-1.jpg"
+            alt="تخفیف ۷۰ درصدی کوتون"
+            width="950"
+            height="460"
+          />
+          <a href="pages/shop-sale.html" class="hero__btn">انتخاب</a>
+        </div>
+        <div class="hero__slide" hidden>
+          <img
+            class="hero__img"
+            src="assets/images/slider-2.jpg"
+            alt="کالکشن تابستانی کوتون"
+            width="950"
+            height="460"
+          />
+          <a href="pages/shop-sale.html" class="hero__btn">انتخاب</a>
+        </div>
+        <div class="hero__slide" hidden>
+          <img
+            class="hero__img"
+            src="assets/images/slider-3.jpg"
+            alt="استایل فصل جدید کوتون"
+            width="950"
+            height="460"
+          />
+          <a href="pages/shop.html" class="hero__btn">انتخاب</a>
+        </div>
+        <button class="hero__next" aria-label="اسلاید بعدی">&#10094;</button>
+      </section>
+      <div class="dots">
+        <button class="dots__item is-active" aria-label="اسلاید ۱"></button>
+        <button class="dots__item" aria-label="اسلاید ۲"></button>
+        <button class="dots__item" aria-label="اسلاید ۳"></button>
+      </div>
+
+      <!-- Quick categories -->
+      <ul class="quick">
+        <li>
+          <a
+            href="pages/shop.html?category=%D9%BE%DB%8C%D8%B1%D8%A7%D9%87%D9%86"
+            class="quick__item"
+            ><img src="assets/icons/uniform.svg" alt="" /><span>پیراهن</span></a
+          >
+        </li>
+        <li>
+          <a
+            href="pages/shop.html?category=%D8%B4%D9%84%D9%88%D8%A7%D8%B1"
+            class="quick__item"
+            ><img src="assets/icons/jeans.svg" alt="" /><span>شلوار</span></a
+          >
+        </li>
+        <li>
+          <a
+            href="pages/shop.html?category=%D9%87%D9%88%D8%AF%DB%8C"
+            class="quick__item"
+            ><img src="assets/icons/hoodie.svg" alt="" /><span>هودی</span></a
+          >
+        </li>
+        <li>
+          <a href="pages/shop.html?category=%DA%A9%D8%AA" class="quick__item"
+            ><img src="assets/icons/raincoat.svg" alt="" /><span>کت</span></a
+          >
+        </li>
+      </ul>
+
+      <!-- Main categories -->
+      <ul class="categories">
+        <li>
+          <a
+            href="pages/shop.html?category=%D9%84%D8%A8%D8%A7%D8%B3%20%D8%B2%D9%86%D8%A7%D9%86%D9%87"
+            ><img src="assets/images/01.jpg" alt="لباس زنانه"
+          /></a>
+        </li>
+        <li>
+          <a
+            href="pages/shop.html?category=%D9%84%D8%A8%D8%A7%D8%B3%20%D9%85%D8%B1%D8%AF%D8%A7%D9%86%D9%87"
+            ><img src="assets/images/02.jpg" alt="لباس مردانه"
+          /></a>
+        </li>
+        <li>
+          <a href="pages/shop-sale.html"
+            ><img src="assets/images/03.jpg" alt="فروش ویژه"
+          /></a>
+        </li>
+        <li>
+          <a
+            href="pages/shop.html?category=%D9%84%D8%A8%D8%A7%D8%B3%20%D8%A8%DA%86%D9%87%E2%80%8C%DA%AF%D8%A7%D9%86%D9%87"
+            ><img src="assets/images/04.jpg" alt="لباس بچه‌گانه"
+          /></a>
+        </li>
+      </ul>
+
+      <!-- Newest products -->
+      <section class="section">
+        <h2 class="section__title">جدیدترین ها</h2>
+        <div class="showcase showcase--purple">
+          <a href="pages/shop-sale.html" class="showcase__promo"
+            ><h3>پیشنهادات ویژه</h3>
+            <img src="assets/images/box.jpg" alt=""
+          /></a>
+          <div class="showcase__track" data-storefront-newest>
+            <a href="pages/product/index.html?id=014" class="card">
+              <span class="card__badge">جدید</span>
+              <img class="card__img" src="assets/images/014.jpg" alt="" />
+              <h3 class="card__title">تی شرت دو رو چاپ مردانه مدل ۰۳۷</h3>
+              <p class="card__price">۸۶۸,۰۰۰ تومان</p>
+            </a>
+            <a href="pages/product/index.html?id=013" class="card">
+              <span class="card__badge">جدید</span>
+              <img class="card__img" src="assets/images/013.jpg" alt="" />
+              <h3 class="card__title">شمیز زنانه درسا مدل ۰۸۵۱</h3>
+              <del class="card__old">۷۲۰,۰۰۰</del>
+              <p class="card__price">۵۹۷,۰۰۰ تومان</p>
+            </a>
+            <a href="pages/product/index.html?id=012" class="card">
+              <span class="card__badge">جدید</span>
+              <img class="card__img" src="assets/images/012.jpg" alt="" />
+              <h3 class="card__title">
+                تی شرت آستین کوتاه یقه گرد مردانه مدل ۰۳۹
+              </h3>
+              <p class="card__price">۸۸۷,۰۰۰ تومان</p>
+            </a>
+            <a href="pages/product/index.html?id=011" class="card">
+              <span class="card__badge">جدید</span>
+              <img class="card__img" src="assets/images/011.jpg" alt="" />
+              <h3 class="card__title">
+                ست تیشرت و شلوارک مردانه هایکا مدل ۰۸۴۶
+              </h3>
+              <p class="card__price">۹۲۷,۰۰۰ تومان</p>
+            </a>
+
+            <a href="pages/product/index.html?id=ma1" class="card" hidden>
+              <span class="card__badge">جدید</span>
+              <img class="card__img" src="assets/images/ma1.jpg" alt="" />
+              <h3 class="card__title">لباس مردانه مدل ۶۰۱</h3>
+              <p class="card__price">۷۴۰,۰۰۰ تومان</p>
+            </a>
+            <a href="pages/product/index.html?id=z1" class="card" hidden>
+              <span class="card__badge">جدید</span>
+              <img class="card__img" src="assets/images/z1.jpg" alt="" />
+              <h3 class="card__title">لباس زنانه مدل ۵۰۱</h3>
+              <p class="card__price">۶۹۰,۰۰۰ تومان</p>
+            </a>
+            <a href="pages/product/index.html?id=h1" class="card" hidden>
+              <span class="card__badge">جدید</span>
+              <img class="card__img" src="assets/images/h1.jpg" alt="" />
+              <h3 class="card__title">هودی کلاه‌دار مدل ۱۰۱</h3>
+              <p class="card__price">۱,۰۹۰,۰۰۰ تومان</p>
+            </a>
+            <a href="pages/product/index.html?id=p1" class="card" hidden>
+              <span class="card__badge">جدید</span>
+              <img class="card__img" src="assets/images/p1.jpg" alt="" />
+              <h3 class="card__title">پیراهن مدل ۲۰۱</h3>
+              <p class="card__price">۷۸۰,۰۰۰ تومان</p>
+            </a>
+          </div>
+
+          <button class="showcase__next" aria-label="بعدی">&#10095;</button>
+          <button class="showcase__prev" aria-label="قبلی">&#10095;</button>
+        </div>
+      </section>
+
+      <!-- Wide banner -->
+      <a href="pages/shop-sale.html" class="banner"
+        ><img
+          src="assets/images/1741077917.jpg"
+          alt="تا ۷۰٪ تخفیف محصولات تکسایز"
+      /></a>
+
+      <!-- Banner slider -->
+      <section class="duo">
+        <a href="pages/shop.html"
+          ><img src="assets/images/download.jpg" alt="انواع دامن"
+        /></a>
+        <a href="pages/shop.html"
+          ><img
+            src="assets/images/Sensi-Wide-Banner-1-768x264.jpg"
+            alt="ست‌های پیشنهادی"
+        /></a>
+      </section>
+
+      <!-- Discounted products -->
+      <section class="section">
+        <h2 class="section__title">تخفیفات</h2>
+        <div class="showcase showcase--green">
+          <a href="pages/shop-sale.html" class="showcase__promo"
+            ><h3>تخفیفات شگفت انگیز</h3>
+            <img src="assets/images/box.jpg" alt=""
+          /></a>
+          <div class="showcase__track" data-storefront-discounts>
+            <a href="pages/product/index.html?id=018" class="card">
+              <span class="card__badge">تخفیف</span>
+              <img class="card__img" src="assets/images/018.jpg" alt="" />
+              <h3 class="card__title">سوییشرت پنبه ای دورس مردانه مدل ۰۷۶۸</h3>
+              <p class="card__price">۹۶۸,۰۰۰ تومان</p>
+              <div class="colors">
+                <i style="background: #4a5568"></i
+                ><i style="background: #e8a35c"></i
+                ><i style="background: #2ecc40"></i>
+              </div>
+            </a>
+            <a href="pages/product/index.html?id=017" class="card">
+              <span class="card__badge">تخفیف</span>
+              <img class="card__img" src="assets/images/017.jpg" alt="" />
+              <h3 class="card__title">سارافون مجلسی دخترانه</h3>
+              <del class="card__old">۲,۸۰۰,۰۰۰</del>
+              <p class="card__price">۱,۶۰۲,۰۰۰ تومان</p>
+              <div class="colors">
+                <i style="background: #5cb88a"></i
+                ><i style="background: #8a6b6b"></i
+                ><i style="background: #ddd"></i>
+              </div>
+            </a>
+            <a href="pages/product/index.html?id=016" class="card">
+              <span class="card__badge">تخفیف</span>
+              <img class="card__img" src="assets/images/016.jpg" alt="" />
+              <h3 class="card__title">شمیز کتان پایزه پایین هلال مدل ۰۶۳۳</h3>
+              <p class="card__price">۳,۸۰۷,۰۰۰ تومان</p>
+              <div class="colors">
+                <i style="background: #c9b84a"></i
+                ><i style="background: #b0323c"></i
+                ><i style="background: #3d6bd1"></i>
+              </div>
+            </a>
+            <a href="pages/product/index.html?id=015" class="card">
+              <span class="card__badge">تخفیف</span>
+              <img class="card__img" src="assets/images/015.jpg" alt="" />
+              <h3 class="card__title">
+                ست بلوز شلوار پاییزه نیل خرگوش مدل ۰۶۳۱
+              </h3>
+              <p class="card__price">۲,۴۷۰,۰۰۰ تومان</p>
+              <div class="colors"><i style="background: #c47fb0"></i></div>
+            </a>
+
+            <a href="pages/product/index.html?id=h2" class="card" hidden>
+              <span class="card__badge">تخفیف</span>
+              <img class="card__img" src="assets/images/h2.jpg" alt="" />
+              <h3 class="card__title">هودی کلاه‌دار مدل ۱۰۲</h3>
+              <del class="card__old">۱,۴۸۰,۰۰۰</del>
+              <p class="card__price">۱,۱۸۰,۰۰۰ تومان</p>
+              <div class="colors">
+                <i style="background: #8b93a1"></i
+                ><i style="background: #e8a35c"></i
+                ><i style="background: #b0323c"></i>
+              </div>
+            </a>
+            <a href="pages/product/index.html?id=p3" class="card" hidden>
+              <span class="card__badge">تخفیف</span>
+              <img class="card__img" src="assets/images/p3.jpg" alt="" />
+              <h3 class="card__title">پیراهن مدل ۲۰۳</h3>
+              <del class="card__old">۱,۱۵۰,۰۰۰</del>
+              <p class="card__price">۹۲۰,۰۰۰ تومان</p>
+              <div class="colors">
+                <i style="background: #b0323c"></i
+                ><i style="background: #eee"></i
+                ><i style="background: #5cb88a"></i>
+              </div>
+            </a>
+            <a href="pages/product/index.html?id=z3" class="card" hidden>
+              <span class="card__badge">تخفیف</span>
+              <img class="card__img" src="assets/images/z3.jpg" alt="" />
+              <h3 class="card__title">لباس زنانه مدل ۵۰۳</h3>
+              <del class="card__old">۱,۱۸۰,۰۰۰</del>
+              <p class="card__price">۹۴۰,۰۰۰ تومان</p>
+              <div class="colors">
+                <i style="background: #222"></i
+                ><i style="background: #3d6bd1"></i
+                ><i style="background: #c47fb0"></i>
+              </div>
+            </a>
+            <a href="pages/product/index.html?id=ma2" class="card" hidden>
+              <span class="card__badge">تخفیف</span>
+              <img class="card__img" src="assets/images/ma2.jpg" alt="" />
+              <h3 class="card__title">لباس مردانه مدل ۶۰۲</h3>
+              <del class="card__old">۱,۱۰۰,۰۰۰</del>
+              <p class="card__price">۸۸۰,۰۰۰ تومان</p>
+              <div class="colors">
+                <i style="background: #e8a35c"></i
+                ><i style="background: #b0323c"></i
+                ><i style="background: #eee"></i>
+              </div>
+            </a>
+          </div>
+
+          <button class="showcase__next" aria-label="بعدی">&#10095;</button>
+          <button class="showcase__prev" aria-label="قبلی">&#10095;</button>
+        </div>
+      </section>
+
+      <!-- Articles -->
+      <section class="section">
+        <h2 class="section__title">مقالات</h2>
+        <div class="posts">
+          <article class="post">
+            <img src="assets/images/m4.jpg" alt="" />
+            <h3 class="post__title">
+              شنل برند فرانسوی با استایل‌های کلاسیک و مدرن
+            </h3>
+            <time class="post__date">مهر ۱۴۰۵</time>
+            <a href="pages/article.html" class="post__more">ادامه مطلب</a>
+          </article>
+          <article class="post">
+            <img src="assets/images/m3.jpg" alt="" />
+            <h3 class="post__title">
+              کت شلوار مازراتی برای مهمانی؛ دلیل محبوبیت ۵
+            </h3>
+            <time class="post__date">مهر ۱۴۰۵</time>
+            <a href="pages/article.html" class="post__more">ادامه مطلب</a>
+          </article>
+          <article class="post">
+            <img src="assets/images/m2.jpg" alt="" />
+            <h3 class="post__title">چطور لگ را با لباس‌های مختلف ست کنیم؟</h3>
+            <time class="post__date">مهر ۱۴۰۵</time>
+            <a href="pages/article.html" class="post__more">ادامه مطلب</a>
+          </article>
+          <article class="post">
+            <img src="assets/images/m1.jpg" alt="" />
+            <h3 class="post__title">
+              راهنمای خرید تیشرت زنانه مناسب؛ ویژگی‌هایی که باید بدانید
+            </h3>
+            <time class="post__date">مهر ۱۴۰۵</time>
+            <a href="pages/article.html" class="post__more">ادامه مطلب</a>
+          </article>
+        </div>
+        <a href="pages/blog.html" class="btn btn--dark btn--sm posts__all"
+          >مشاهده همه</a
+        >
+      </section>
+
+      <!-- Brands -->
+      <ul class="brands">
+        <li><img src="assets/images/b5.jpg" alt="Nizel" /></li>
+        <li><img src="assets/images/b3.jpg" alt="Narian" /></li>
+        <li><img src="assets/images/b4.jpg" alt="Arian" /></li>
+        <li><img src="assets/images/b2.jpg" alt="Gordye" /></li>
+        <li><img src="assets/images/b1.jpg" alt="Brands" /></li>
+      </ul>
+    </main>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <form class="container newsletter__form">
+        <h2 class="newsletter__title">دریافت خبر از آینیم</h2>
+        <input
+          class="newsletter__input"
+          type="email"
+          placeholder="ایمیل خود را وارد کنید"
+          required
+        />
+        <button class="btn btn--success">ارسال</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__about">
+          <img
+            src="assets/images/aynim-high-resolution-logo.png"
+            alt="Aynim"
+            class="footer__logo"
+          />
+          <p>
+            به فروشگاه آنلاین آینیم خوش آمدید. در فروشگاه ما انواع لباس و کیف و
+            کفش مردانه و زنانه موجود می باشد لطفا از محصولات ما دیدن نمایید.
+          </p>
+          <p>
+            برای دریافت اطلاعات فروشگاه به پیج اینستاگرام فروشگاه به آدرس زیر
+            مراجعه کنید
+          </p>
+          <a
+            href="https://www.instagram.com/aynim/"
+            target="_blank"
+            rel="noopener"
+            class="footer__social"
+            ><img
+              class="footer__social-icon"
+              src="assets/icons/Insta.svg"
+              alt=""
+            />AYNIM</a
+          >
+        </div>
+
+        <nav class="footer__col">
+          <h3>لینک های کاربردی</h3>
+          <ul class="footer__links">
             <li>
-                <a href="pages/faq.html#discount">
-                    <i class="ri-arrow-left-s-line"></i>
-                     چگونه کد تخفیف هارو داشته باشم؟
-                </a>
+              <a href="index.html">
+                <i class="ri-arrow-left-s-line"></i>
+                خانه
+              </a>
             </li>
 
             <li>
-                <a href="pages/faq.html#delivery">
-                    <i class="ri-arrow-left-s-line"></i>
-                     محصول کی به دستم می رسه؟
-                </a>
+              <a href="pages/shop.html">
+                <i class="ri-arrow-left-s-line"></i>
+                همه محصولات
+              </a>
             </li>
 
+            <li>
+              <a
+                href="pages/shop.html?category=%D9%84%D8%A8%D8%A7%D8%B3%20%D9%85%D8%B1%D8%AF%D8%A7%D9%86%D9%87"
+              >
+                <i class="ri-arrow-left-s-line"></i>
+                لباس مردانه
+              </a>
+            </li>
 
-        </ul>
-      </nav>
-    </div>
-    <p class="footer__copy">کلیه حقوق محفوظ و مربوط به آینیم می باشد</p>
-  </footer>
+            <li>
+              <a
+                href="pages/shop.html?category=%D9%84%D8%A8%D8%A7%D8%B3%20%D8%B2%D9%86%D8%A7%D9%86%D9%87"
+              >
+                <i class="ri-arrow-left-s-line"></i>
+                لباس زنانه
+              </a>
+            </li>
+          </ul>
+        </nav>
 
-  <script src="js/slider.js"></script>
-  <script src="js/showcase.js"></script>
-  <script src="js/ui.js"></script>
-  <script src="js/cart.js"></script>
-  <script src="js/products-data.js"></script>
-  <script src="js/wishlist.js"></script>
-</body>
+        <div class="footer__col">
+          <h3>تماس با ما</h3>
+          <ul class="contact">
+            <li>
+              <img src="assets/icons/phone.svg" alt="" /><a
+                href="tel:09017366405"
+                >09017366405</a
+              >
+            </li>
+            <li>
+              <img src="assets/icons/email.svg" alt="" /><a
+                href="mailto:aynim@gmail.com"
+                >aynim@gmail.com</a
+              >
+            </li>
+            <li>
+              <img src="assets/icons/map.svg" alt="" />یزد - فروشگاه آینیم
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>نماد ها</h3>
+          <div class="trust">
+            <a href="https://www.zarinpal.com" target="_blank" rel="noopener"
+              ><img src="assets/images/Zarin.png" alt="زرین پال"
+            /></a>
+            <a href="https://enamad.ir" target="_blank" rel="noopener"
+              ><img src="assets/images/ENAMADpng.parspng.com_.png" alt="اینماد"
+            /></a>
+          </div>
+        </div>
+
+        <nav class="footer__col">
+          <h3>راهنمای کاربر</h3>
+          <ul class="footer__links">
+            <li>
+              <a href="pages/help.html#account">
+                <i class="ri-arrow-left-s-line"></i>
+                نحوه ساخت حساب
+              </a>
+            </li>
+
+            <li>
+              <a href="pages/help.html#order">
+                <i class="ri-arrow-left-s-line"></i>
+                نحوه ثبت سفارش
+              </a>
+            </li>
+
+            <li>
+              <a href="pages/help.html#complaint">
+                <i class="ri-arrow-left-s-line"></i>
+                ثبت شکایت
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col">
+          <h3>سوالات متداول</h3>
+          <ul class="footer__links">
+            <li>
+              <a href="pages/faq.html#discount">
+                <i class="ri-arrow-left-s-line"></i>
+                چگونه کد تخفیف هارو داشته باشم؟
+              </a>
+            </li>
+
+            <li>
+              <a href="pages/faq.html#delivery">
+                <i class="ri-arrow-left-s-line"></i>
+                محصول کی به دستم می رسه؟
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer__copy">کلیه حقوق محفوظ و مربوط به آینیم می باشد</p>
+    </footer>
+
+    <script src="js/slider.js"></script>
+    <script src="js/showcase.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/products-data.js"></script>
+    <script src="js/categories.js"></script>
+    <script src="js/storefront-sync.js"></script>
+    <script src="js/storefront-products.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/storefront-banner.js"></script>
+    <script src="js/storefront-settings.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/auth-ui.js"></script>
+  </body>
 </html>

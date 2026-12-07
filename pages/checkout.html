@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>تکمیل سفارش | Aynim</title>
+    <link rel="icon" href="../assets/images/aynim-high-resolution-logo.png" />
+    <link rel="stylesheet" href="../assets/icons/remixicon/remixicon.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/inner.css" />
+    <link rel="stylesheet" href="../css/cart.css" />
+    <link rel="stylesheet" href="../css/checkout.css" />
+    <link rel="stylesheet" href="../css/animations.css" />
+    <style>
+      .checkout-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1.5fr) minmax(17rem, 0.8fr);
+        gap: 1.25rem;
+        align-items: start;
+        margin-bottom: 3rem;
+      }
+      .checkout-summary {
+        position: sticky;
+        top: 1rem;
+      }
+      .checkout-line {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.7rem 0;
+        border-bottom: 1px solid var(--border);
+        font-size: 0.85rem;
+      }
+      .checkout-total {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding-top: 1rem;
+        margin-top: 0.5rem;
+        border-top: 1px solid var(--border);
+        font-weight: 700;
+      }
+      [data-checkout-addresses] {
+        margin-bottom: 1rem;
+      }
+      @media (max-width: 800px) {
+        .checkout-layout {
+          grid-template-columns: 1fr;
+        }
+        .checkout-summary {
+          position: static;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <span class="page-loader__mark">AYNIM</span
+      ><span class="page-loader__spinner"></span>
+    </div>
+    <header class="header">
+      <div class="container header__top">
+        <a href="../index.html" class="header__logo"
+          ><img
+            src="../assets/images/aynim-high-resolution-logo.png"
+            alt="Aynim"
+        /></a>
+        <div class="header__actions">
+          <a href="cart.html" class="btn btn--outline btn--sm"
+            ><i class="ri-arrow-right-line"></i> بازگشت به سبد</a
+          >
+          <a href="../user/index.html" class="btn btn--primary btn--sm"
+            ><i class="ri-user-line"></i> حساب کاربری</a
+          >
+        </div>
+      </div>
+    </header>
+    <main class="container">
+      <nav class="breadcrumb" aria-label="مسیر صفحه">
+        <ol>
+          <li><a href="../index.html">خانه</a></li>
+          <li><a href="cart.html">سبد خرید</a></li>
+          <li>تکمیل سفارش</li>
+        </ol>
+      </nav>
+      <div class="page-head">
+        <h1 class="page-head__title">تکمیل سفارش</h1>
+        <p class="page-head__count">مرحله نهایی خرید</p>
+      </div>
+      <ul class="steps">
+        <li class="steps__item is-done">سبد خرید</li>
+        <li class="steps__item is-current">اطلاعات ارسال</li>
+        <li class="steps__item">ثبت سفارش</li>
+      </ul>
+
+      <div class="checkout-layout">
+        <form class="checkout" data-checkout-form>
+          <p data-checkout-warning role="status" hidden></p>
+          <fieldset class="block">
+            <legend class="block__title">اطلاعات تحویل سفارش</legend>
+            <select
+              class="field__input"
+              data-checkout-addresses
+              hidden
+              aria-label="انتخاب آدرس ذخیره‌شده"
+            >
+              <option value="">انتخاب آدرس ذخیره‌شده</option>
+            </select>
+            <div class="block__grid">
+              <label class="field"
+                ><span class="field__label">نام تحویل‌گیرنده</span
+                ><input
+                  class="field__input"
+                  name="fullName"
+                  type="text"
+                  autocomplete="name"
+                  required
+                  minlength="3"
+              /></label>
+              <label class="field"
+                ><span class="field__label">شماره موبایل</span
+                ><input
+                  class="field__input"
+                  name="phone"
+                  type="tel"
+                  inputmode="numeric"
+                  autocomplete="tel"
+                  required
+                  pattern="[0-9۰-۹٠-٩]{11}"
+              /></label>
+              <label class="field"
+                ><span class="field__label">استان</span
+                ><select
+                  class="field__input"
+                  name="province"
+                  required
+                  data-iran-province
+                >
+                  <option value="">انتخاب استان</option>
+                </select></label
+              >
+              <label class="field"
+                ><span class="field__label">شهر</span
+                ><select
+                  class="field__input"
+                  name="city"
+                  required
+                  data-iran-city
+                  disabled
+                >
+                  <option value="">ابتدا استان را انتخاب کنید</option>
+                </select></label
+              >
+              <label class="field field--wide"
+                ><span class="field__label">نشانی کامل</span
+                ><textarea
+                  class="field__input"
+                  name="address"
+                  rows="3"
+                  required
+                  minlength="10"
+                ></textarea>
+              </label>
+              <label class="field"
+                ><span class="field__label">کد پستی (۱۰ رقم)</span
+                ><input
+                  class="field__input"
+                  name="postalCode"
+                  type="text"
+                  inputmode="numeric"
+                  required
+                  pattern="[0-9۰-۹٠-٩]{10}"
+                  maxlength="10"
+              /></label>
+            </div>
+            <label class="check" style="margin-top: 1rem"
+              ><input type="checkbox" name="saveAddress" checked /> ذخیره این
+              آدرس در حساب کاربری</label
+            >
+          </fieldset>
+          <fieldset class="block">
+            <legend class="block__title">روش پرداخت</legend>
+            <div class="choices">
+              <label class="choice"
+                ><input
+                  type="radio"
+                  name="paymentMethod"
+                  value="پرداخت در محل"
+                  checked
+                /><span class="choice__box"
+                  ><i class="ri-wallet-3-line"></i
+                  ><span
+                    ><strong>پرداخت در محل</strong
+                    ><small style="display: block; color: var(--muted)"
+                      >مبلغ سفارش هنگام تحویل پرداخت می‌شود.</small
+                    ></span
+                  ></span
+                ></label
+              >
+            </div>
+          </fieldset>
+          <button type="submit" class="btn btn--primary">
+            <i class="ri-check-line"></i> ثبت نهایی سفارش
+          </button>
+        </form>
+
+        <aside class="block checkout-summary">
+          <h2 class="block__title">خلاصه سفارش</h2>
+          <div data-checkout-items></div>
+          <div class="checkout-coupon" data-checkout-coupon-box>
+            <label class="field__label" for="checkout-coupon-code"
+              >کد تخفیف</label
+            >
+            <div class="checkout-coupon__controls">
+              <input
+                class="field__input"
+                id="checkout-coupon-code"
+                type="text"
+                inputmode="text"
+                autocomplete="off"
+                placeholder="کد تخفیف را وارد کنید"
+                dir="ltr"
+              />
+              <button
+                class="btn btn--outline"
+                type="button"
+                data-checkout-coupon-apply
+              >
+                اعمال کد
+              </button>
+            </div>
+            <p
+              class="checkout-coupon__message"
+              data-checkout-coupon-message
+              role="status"
+              aria-live="polite"
+            ></p>
+          </div>
+          <div class="checkout-line" data-checkout-coupon-row hidden>
+            <span>مبلغ تخفیف</span
+            ><strong data-checkout-coupon-discount>—</strong>
+          </div>
+          <div class="checkout-line">
+            <span>هزینه ارسال</span><strong data-checkout-shipping>—</strong>
+          </div>
+          <div class="checkout-total">
+            <span>مبلغ قابل پرداخت</span
+            ><strong data-checkout-total>۰ تومان</strong>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <script src="../js/products-data.js"></script>
+    <script src="../js/storefront-sync.js"></script>
+    <script src="../js/ui.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/orders.js"></script>
+    <script src="../js/iran-location-select.js"></script>
+    <script src="../js/checkout.js"></script>
+    <script src="../js/storefront-banner.js"></script>
+    <script src="../js/storefront-settings.js"></script>
+  </body>
+</html>

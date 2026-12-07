@@ -1,0 +1,463 @@
+<!doctype html>
+<html dir="rtl" lang="fa">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>مدیران و دسترسی‌ها | پنل Aynim</title>
+    <link href="../assets/images/aynim-high-resolution-logo.png" rel="icon" />
+    <link href="../assets/icons/remixicon/remixicon.css" rel="stylesheet" />
+    <link href="css/admin.css" rel="stylesheet" />
+    <link href="css/admin-pages.css" rel="stylesheet" />
+  </head>
+  <body>
+    <script src="../js/ui.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/products-data.js"></script>
+    <script src="../js/categories.js"></script>
+    <script src="../js/orders.js"></script>
+    <script src="../js/admin-panel.js"></script>
+    <div class="admin">
+      <input
+        class="admin__toggle"
+        hidden
+        id="admin-menu-toggle"
+        type="checkbox"
+      />
+      <aside class="admin-sidebar">
+        <a class="admin-sidebar__brand" href="index.html"
+          ><i class="ri-shield-star-fill"></i><span>پنل Aynim</span></a
+        >
+        <nav class="admin-sidebar__nav">
+          <span class="admin-sidebar__group">عمومی</span>
+          <a class="admin-sidebar__link" href="index.html"
+            ><i class="ri-dashboard-line"></i><span>داشبورد</span></a
+          >
+          <span class="admin-sidebar__group">فروش</span>
+          <a class="admin-sidebar__link" href="orders.html"
+            ><i class="ri-shopping-bag-3-line"></i><span>سفارش‌ها</span></a
+          >
+          <a class="admin-sidebar__link" href="discounts.html"
+            ><i class="ri-coupon-3-line"></i><span>تخفیف‌ها</span></a
+          >
+          <a class="admin-sidebar__link" href="banners.html"
+            ><i class="ri-image-line"></i><span>بنرها</span></a
+          >
+          <span class="admin-sidebar__group">کاتالوگ</span>
+          <a class="admin-sidebar__link" href="products.html"
+            ><i class="ri-t-shirt-line"></i><span>محصولات</span></a
+          >
+          <a class="admin-sidebar__link" href="categories.html"
+            ><i class="ri-price-tag-3-line"></i><span>دسته‌بندی‌ها</span></a
+          >
+          <a class="admin-sidebar__link" href="articles.html"
+            ><i class="ri-article-line"></i><span>مقالات</span></a
+          >
+          <span class="admin-sidebar__group">مشتریان</span>
+          <a class="admin-sidebar__link" href="customers.html"
+            ><i class="ri-group-line"></i><span>مشتریان</span></a
+          >
+          <a class="admin-sidebar__link" href="comments.html"
+            ><i class="ri-chat-3-line"></i><span>دیدگاه‌ها</span></a
+          >
+          <span class="admin-sidebar__group">تنظیمات</span>
+          <a class="admin-sidebar__link" href="settings.html"
+            ><i class="ri-settings-3-line"></i><span>تنظیمات فروشگاه</span></a
+          >
+          <span class="admin-sidebar__group">مدیریت دسترسی‌ها</span>
+          <a
+            class="admin-sidebar__link admin-sidebar__link--active"
+            data-admin-managers-link
+            href="managers.html"
+            ><i class="ri-shield-user-line"></i
+            ><span>مدیران و دسترسی‌ها</span></a
+          >
+        </nav>
+        <div class="admin-sidebar__footer">
+          <a class="admin-sidebar__link" href="../index.html"
+            ><i class="ri-arrow-go-back-line"></i
+            ><span>بازگشت به فروشگاه</span></a
+          >
+        </div>
+      </aside>
+      <div class="admin-main">
+        <header class="admin-topbar">
+          <label
+            aria-label="منو"
+            class="admin-topbar__toggle"
+            for="admin-menu-toggle"
+            ><i class="ri-menu-3-line"></i
+          ></label>
+          <span class="admin-topbar__title">مدیران و دسترسی‌ها</span>
+          <div class="admin-topbar__actions">
+            <a
+              class="admin-topbar__action"
+              href="../index.html"
+              title="مشاهده فروشگاه"
+              ><i class="ri-store-3-line"></i
+            ></a>
+            <a class="admin-topbar__user" href="index.html"
+              ><span class="admin-topbar__avatar">م</span
+              ><span class="admin-topbar__name">مدیر اصلی</span></a
+            >
+          </div>
+        </header>
+        <main class="admin-content">
+          <div class="admin-content__inner">
+            <nav class="breadcrumb">
+              <ol>
+                <li><a href="index.html">داشبورد</a></li>
+                <li>مدیران و دسترسی‌ها</li>
+              </ol>
+            </nav>
+            <div class="admin-head">
+              <div>
+                <h1 class="admin-head__title">مدیران و دسترسی‌ها</h1>
+                <p class="admin-head__desc">
+                  مدیران فروشگاه و سطح دسترسی هر حساب را مدیریت کنید.
+                </p>
+              </div>
+            </div>
+
+            <section class="admin-card manager-owner-card">
+              <div class="admin-card__head">
+                <h2 class="admin-card__title">
+                  <i class="ri-shield-star-line"></i> مدیر اصلی
+                </h2>
+                <span class="badge badge--active">دسترسی کامل</span>
+              </div>
+              <div class="admin-card__body">
+                <div class="manager-owner-info">
+                  <span class="manager-owner-info__avatar"
+                    ><i class="ri-user-star-line"></i
+                  ></span>
+                  <div>
+                    <strong data-primary-admin-name>مدیر اصلی</strong
+                    ><span>حساب اصلی فروشگاه با دسترسی کامل به همه بخش‌ها</span>
+                  </div>
+                </div>
+                <form class="manager-password-form" data-primary-password-form>
+                  <div class="form-grid">
+                    <div class="field">
+                      <label class="field__label" for="primary-current-password"
+                        >رمز عبور فعلی</label
+                      ><input
+                        class="field__input"
+                        id="primary-current-password"
+                        name="currentPassword"
+                        type="password"
+                        autocomplete="current-password"
+                        required
+                      />
+                    </div>
+                    <div class="field">
+                      <label class="field__label" for="primary-new-password"
+                        >رمز عبور جدید</label
+                      ><input
+                        class="field__input"
+                        id="primary-new-password"
+                        name="newPassword"
+                        type="password"
+                        autocomplete="new-password"
+                        minlength="10"
+                        required
+                      />
+                    </div>
+                    <div class="field">
+                      <label class="field__label" for="primary-confirm-password"
+                        >تکرار رمز جدید</label
+                      ><input
+                        class="field__input"
+                        id="primary-confirm-password"
+                        name="confirmPassword"
+                        type="password"
+                        autocomplete="new-password"
+                        minlength="10"
+                        required
+                      />
+                    </div>
+                  </div>
+                  <div class="form-actions">
+                    <button class="btn btn--primary" type="submit">
+                      <i class="ri-lock-password-line"></i> تغییر رمز مدیر اصلی
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </section>
+
+            <section class="admin-card manager-create-card">
+              <div class="admin-card__head">
+                <h2 class="admin-card__title">
+                  <i class="ri-user-add-line"></i> افزودن مدیر جدید
+                </h2>
+              </div>
+              <div class="admin-card__body">
+                <form data-create-manager-form>
+                  <div class="form-grid">
+                    <div class="field">
+                      <label class="field__label" for="manager-fullname"
+                        >نام و نام خانوادگی</label
+                      ><input
+                        class="field__input"
+                        id="manager-fullname"
+                        name="fullName"
+                        type="text"
+                        autocomplete="name"
+                        required
+                      />
+                    </div>
+                    <div class="field">
+                      <label class="field__label" for="manager-username"
+                        >نام کاربری</label
+                      ><input
+                        class="field__input"
+                        id="manager-username"
+                        name="username"
+                        type="text"
+                        autocomplete="off"
+                        dir="ltr"
+                        required
+                      />
+                    </div>
+                    <div class="field">
+                      <label class="field__label" for="manager-password"
+                        >رمز عبور</label
+                      ><input
+                        class="field__input"
+                        id="manager-password"
+                        name="password"
+                        type="password"
+                        autocomplete="new-password"
+                        minlength="10"
+                        required
+                      />
+                    </div>
+                    <div class="field">
+                      <label class="field__label" for="manager-confirm-password"
+                        >تکرار رمز عبور</label
+                      ><input
+                        class="field__input"
+                        id="manager-confirm-password"
+                        name="confirmPassword"
+                        type="password"
+                        autocomplete="new-password"
+                        minlength="10"
+                        required
+                      />
+                    </div>
+                  </div>
+                  <div class="manager-permissions-block">
+                    <div class="manager-permissions-block__head">
+                      <h3>دسترسی‌های مدیر</h3>
+                      <span
+                        >فقط بخش‌های انتخاب‌شده برای این مدیر فعال
+                        می‌شوند.</span
+                      >
+                    </div>
+                    <div
+                      class="manager-permissions-grid"
+                      data-create-permissions
+                    >
+                      <label class="manager-permission"
+                        ><input
+                          type="checkbox"
+                          name="permissions"
+                          value="dashboard"
+                          checked
+                        /><span
+                          ><i class="ri-dashboard-line"></i> داشبورد</span
+                        ></label
+                      >
+                      <label class="manager-permission"
+                        ><input
+                          type="checkbox"
+                          name="permissions"
+                          value="orders"
+                        /><span
+                          ><i class="ri-shopping-bag-3-line"></i> سفارش‌ها</span
+                        ></label
+                      >
+                      <label class="manager-permission"
+                        ><input
+                          type="checkbox"
+                          name="permissions"
+                          value="products"
+                        /><span
+                          ><i class="ri-t-shirt-line"></i> محصولات</span
+                        ></label
+                      >
+                      <label class="manager-permission"
+                        ><input
+                          type="checkbox"
+                          name="permissions"
+                          value="categories"
+                        /><span
+                          ><i class="ri-price-tag-3-line"></i>
+                          دسته‌بندی‌ها</span
+                        ></label
+                      >
+                      <label class="manager-permission"
+                        ><input
+                          type="checkbox"
+                          name="permissions"
+                          value="discounts"
+                        /><span
+                          ><i class="ri-coupon-3-line"></i> تخفیف‌ها</span
+                        ></label
+                      >
+                      <label class="manager-permission"
+                        ><input
+                          type="checkbox"
+                          name="permissions"
+                          value="banners"
+                        /><span
+                          ><i class="ri-image-line"></i> بنرها</span
+                        ></label
+                      >
+                      <label class="manager-permission"
+                        ><input
+                          type="checkbox"
+                          name="permissions"
+                          value="articles"
+                        /><span
+                          ><i class="ri-article-line"></i> مقالات</span
+                        ></label
+                      >
+                      <label class="manager-permission"
+                        ><input
+                          type="checkbox"
+                          name="permissions"
+                          value="customers"
+                        /><span
+                          ><i class="ri-group-line"></i> مشتریان</span
+                        ></label
+                      >
+                      <label class="manager-permission"
+                        ><input
+                          type="checkbox"
+                          name="permissions"
+                          value="comments"
+                        /><span
+                          ><i class="ri-chat-3-line"></i> دیدگاه‌ها</span
+                        ></label
+                      >
+                      <label class="manager-permission"
+                        ><input
+                          type="checkbox"
+                          name="permissions"
+                          value="settings"
+                        /><span
+                          ><i class="ri-settings-3-line"></i> تنظیمات
+                          فروشگاه</span
+                        ></label
+                      >
+                    </div>
+                  </div>
+                  <div class="form-actions">
+                    <button class="btn btn--primary" type="submit">
+                      <i class="ri-user-add-line"></i> ایجاد حساب مدیر
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </section>
+
+            <section class="admin-card manager-list-card">
+              <div class="admin-card__head">
+                <h2 class="admin-card__title">فهرست مدیران</h2>
+                <span class="manager-count" data-manager-count
+                  >۰ مدیر همکار</span
+                >
+              </div>
+              <div class="table-wrap">
+                <table class="table manager-table">
+                  <thead>
+                    <tr>
+                      <th>مدیر</th>
+                      <th>نام کاربری</th>
+                      <th>دسترسی‌ها</th>
+                      <th>وضعیت</th>
+                      <th>تاریخ ایجاد</th>
+                      <th>عملیات</th>
+                    </tr>
+                  </thead>
+                  <tbody data-admin-managers></tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+        </main>
+      </div>
+      <label class="admin-overlay" for="admin-menu-toggle"></label>
+    </div>
+
+    <div class="manager-modal" data-manager-modal hidden>
+      <div class="manager-modal__backdrop" data-manager-modal-close></div>
+      <section
+        class="manager-modal__panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="manager-modal-title"
+      >
+        <div class="manager-modal__head">
+          <h2 id="manager-modal-title" data-manager-modal-title>ویرایش مدیر</h2>
+          <button
+            class="btn btn--icon"
+            type="button"
+            data-manager-modal-close
+            aria-label="بستن"
+          >
+            <i class="ri-close-line"></i>
+          </button>
+        </div>
+        <form data-manager-modal-form>
+          <div class="manager-modal__permissions" data-modal-permissions></div>
+          <div
+            class="form-grid manager-modal__passwords"
+            data-modal-passwords
+            hidden
+          >
+            <div class="field">
+              <label class="field__label" for="manager-reset-password"
+                >رمز عبور جدید</label
+              ><input
+                class="field__input"
+                id="manager-reset-password"
+                name="newPassword"
+                type="password"
+                autocomplete="new-password"
+                minlength="10"
+              />
+            </div>
+            <div class="field">
+              <label class="field__label" for="manager-reset-confirm"
+                >تکرار رمز عبور</label
+              ><input
+                class="field__input"
+                id="manager-reset-confirm"
+                name="confirmPassword"
+                type="password"
+                autocomplete="new-password"
+                minlength="10"
+              />
+            </div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn--primary" type="submit">ذخیره تغییرات</button
+            ><button
+              class="btn btn--outline"
+              type="button"
+              data-manager-modal-close
+            >
+              انصراف
+            </button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <script src="../js/admin-features.js"></script>
+    <script src="../js/admin-managers.js"></script>
+    <script src="../js/storefront-settings.js"></script>
+  </body>
+</html>
